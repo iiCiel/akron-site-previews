@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cuts &amp; Patches Biker Shop | Barberton, Ohio (practice design)</title>
+<meta name="description" content="Practice design for Cuts &amp; Patches Biker Shop in Barberton, Ohio: custom patches, patch sewing, motorcycle riding gear repairs and leather goods repair. Call (234) 208-8687.">
+<meta name="theme-color" content="#2b1f19">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --leather:#2b1f19; --leather-2:#3a2a21; --leather-3:#4a372b;
+  --gold:#e0b23a; --twill:#efe4cc; --twill-dk:#d9cba9; --red:#9e2a22; --steel:#9aa0a6;
+  --ink:#241914; --text:#efe4cc; --muted:#cdbfa6;
+  --display:"Bowlby One SC","Arial Black",sans-serif;
+  --body:"Archivo",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:1.125rem;line-height:1.6;color:var(--text);
+  background:var(--leather);
+  background-image:radial-gradient(circle at 20% 10%,rgba(255,255,255,.035) 0 1px,transparent 1.5px),radial-gradient(circle at 70% 60%,rgba(0,0,0,.18) 0 1px,transparent 1.5px);
+  background-size:7px 7px,11px 11px;-webkit-text-size-adjust:100%}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.05;text-wrap:balance}
+p{margin:0}
+.demo-bar{background:#1a120e;color:#e6dccb;font-size:.9375rem;text-align:center;padding:.6rem 1rem;line-height:1.35}
+.demo-bar a{color:var(--gold);font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+
+/* hero: the vest back */
+.hero{padding:clamp(2rem,5vw,4rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.vest{width:100%;max-width:520px;height:auto;display:block;margin:0 auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.vest .rocker-text{font-family:var(--display);fill:var(--red)}
+.stitch{fill:none;stroke:var(--gold);stroke-width:7;stroke-linejoin:round}
+.stitch-in{fill:none;stroke:var(--red);stroke-width:1.6;stroke-dasharray:5 4;opacity:.75}
+@media (prefers-reduced-motion:no-preference){
+  .stitch{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:sew 1.6s cubic-bezier(.5,0,.3,1) forwards}
+  .stitch.s2{animation-delay:.45s}.stitch.s3{animation-delay:.9s}
+  @keyframes sew{to{stroke-dashoffset:0}}
+}
+h1{font-size:clamp(2.4rem,5.4vw,4.2rem);color:var(--twill)}
+.lede{margin-top:1.1rem;font-size:clamp(1.15rem,2vw,1.3rem);max-width:30em;color:var(--muted)}
+.lede q{color:var(--twill);quotes:"\201C" "\201D"}
+.actions{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;
+  padding:.85rem 1.35rem;border-radius:999px;border:2px dashed rgba(36,25,20,.55);outline:3px solid var(--gold);outline-offset:-1px;font-size:1.15rem}
+.btn:hover{background:#ecc256;outline-color:#ecc256}
+.btn:focus-visible{outline:3px solid var(--twill);outline-offset:3px}
+.fb{font-weight:600;color:var(--twill)}
+
+/* what it does: sewn-on patches */
+.work{padding:clamp(2.5rem,6vw,4.5rem) 0;background:var(--leather-2);border-top:1px solid #1a120e;border-bottom:1px solid #1a120e}
+.work h2{font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--twill);max-width:20em}
+.work .sub{margin-top:.6rem;color:var(--muted);max-width:38em}
+.patches{list-style:none;margin:2.25rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2rem);align-items:center}
+.patch{position:relative;background:var(--twill);color:var(--ink);font-family:var(--display);font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.15;text-align:center;
+  padding:1.4rem 1.6rem;border:6px solid var(--gold);box-shadow:0 0 0 2px #8a6a1e,0 8px 14px rgba(0,0,0,.35)}
+.patch::after{content:"";position:absolute;inset:6px;border:1.5px dashed rgba(158,42,34,.7);pointer-events:none}
+.patch:nth-child(1){border-radius:999px;transform:rotate(-3deg);padding:1.4rem 2.2rem}
+.patch:nth-child(1)::after{border-radius:999px}
+.patch:nth-child(2){border-radius:6px;transform:rotate(2deg)}
+.patch:nth-child(2)::after{border-radius:3px}
+.patch:nth-child(3){border-radius:22px 22px 60px 60px;transform:rotate(-1.5deg);background:var(--red);color:var(--twill)}
+.patch:nth-child(3)::after{border-color:rgba(239,228,204,.6);border-radius:16px 16px 54px 54px}
+.patch:nth-child(4){border-radius:50%;width:11.5rem;height:11.5rem;display:flex;align-items:center;justify-content:center;transform:rotate(4deg);padding:1.2rem}
+.patch:nth-child(4)::after{border-radius:50%}
+.note{margin-top:2rem;color:var(--muted);font-size:1rem;max-width:40em}
+
+/* reach */
+.reach{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.reach-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,3.5rem);align-items:start}
+.reach h2{font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--twill)}
+.reach p{margin-top:.9rem;color:var(--muted);max-width:30em}
+.phone{display:block;font-family:var(--display);font-size:clamp(2rem,5vw,3rem);color:var(--gold);text-decoration:none;line-height:1.1}
+.phone:hover{text-decoration:underline}
+.reach dl{margin:1.25rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.25rem}
+.reach dt{color:var(--steel)}
+.reach dd{margin:0;color:var(--twill)}
+
+footer{border-top:1px solid #1a120e;background:#221812;padding:1.75rem 0 6rem;font-size:.95rem;color:var(--muted)}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:none;align-items:center;justify-content:space-between;gap:1rem;background:#1a120e;padding:.7rem 1rem;border-top:3px solid var(--gold);z-index:5}
+.callbar span{font-size:.95rem;color:var(--twill);line-height:1.25}
+.callbar a{background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;padding:.65rem 1.1rem;border-radius:999px;white-space:nowrap}
+
+@media (max-width:820px){
+  .hero-in,.reach-in{grid-template-columns:1fr}
+  .vest{max-width:400px}
+  .callbar{display:flex}
+}
+@media (min-width:821px){footer{padding-bottom:1.75rem}}
+@media (max-width:420px){.patch{font-size:1rem}.patch:nth-child(4){width:9.5rem;height:9.5rem}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Practice design for Cuts &amp; Patches Biker Shop by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <svg class="vest" viewBox="0 0 520 560" role="img" aria-label="The back of a leather riding vest with a top patch reading Cuts and Patches, a round needle-and-thread patch, and a bottom patch reading Barberton, Ohio">
+      <defs>
+        <path id="topArc" d="M70 244 Q260 78 450 244"/>
+        <path id="botArc" d="M92 446 Q260 534 428 446"/>
+      </defs>
+      <!-- vest back -->
+      <path d="M70 40 Q150 20 200 60 Q260 90 320 60 Q370 20 450 40 L480 520 Q260 560 40 520 Z" fill="#3e2c22" stroke="#1a120e" stroke-width="4"/>
+      <path d="M200 60 Q260 90 320 60" fill="none" stroke="#5a4232" stroke-width="3" stroke-dasharray="7 6"/>
+      <path d="M52 500 Q260 540 468 500" fill="none" stroke="#5a4232" stroke-width="3" stroke-dasharray="7 6"/>
+      <circle cx="96" cy="78" r="5" fill="#9aa0a6"/><circle cx="424" cy="78" r="5" fill="#9aa0a6"/>
+      <!-- top rocker -->
+      <path d="M58 214 Q260 22 462 214 L430 250 Q260 100 90 250 Z" fill="#efe4cc"/>
+      <path class="stitch s1" style="--len:1250" d="M58 214 Q260 22 462 214 L430 250 Q260 100 90 250 Z"/>
+      <path class="stitch-in" d="M72 214 Q260 40 448 214 L428 236 Q260 92 92 236 Z"/>
+      <text class="rocker-text" font-size="34" text-anchor="middle" letter-spacing="2"><textPath href="#topArc" startOffset="50%" dy="0">CUTS &amp; PATCHES</textPath></text>
+      <!-- center patch -->
+      <circle cx="260" cy="330" r="78" fill="#9e2a22"/>
+      <circle class="stitch s2" style="--len:500" cx="260" cy="330" r="78"/>
+      <circle cx="260" cy="330" r="66" fill="none" stroke="#efe4cc" stroke-width="1.6" stroke-dasharray="5 4" opacity=".7"/>
+      <g transform="rotate(-35 260 330)">
+        <path d="M260 268 L265 375 Q260 392 255 375 Z" fill="#d7dade" stroke="#6d7277" stroke-width="1.5"/>
+        <ellipse cx="260" cy="282" rx="3" ry="8" fill="#9e2a22"/>
+      </g>
+      <path d="M244 290 C200 300 210 360 260 352 C320 344 322 392 282 398" fill="none" stroke="#e0b23a" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- bottom rocker -->
+      <path d="M96 410 Q260 500 424 410 L440 452 Q260 552 80 452 Z" fill="#efe4cc"/>
+      <path class="stitch s3" style="--len:1000" d="M96 410 Q260 500 424 410 L440 452 Q260 552 80 452 Z"/>
+      <text class="rocker-text" font-size="25" text-anchor="middle" letter-spacing="2"><textPath href="#botArc" startOffset="50%">BARBERTON, OHIO</textPath></text>
+    </svg>
+    <div>
+      <h1>Cuts &amp; Patches Biker Shop</h1>
+      <p class="lede">A biker shop in Barberton, Ohio. In its own words: <q>Custom patches, patch sewing, motorcycle riding gear repairs, leather goods repair, etc...</q></p>
+      <div class="actions">
+        <a class="btn" href="tel:+12342088687">Call (234) 208-8687</a>
+        <a class="fb" href="https://www.facebook.com/people/Cuts-Patches-Biker-Shop/100057634111733/" target="_blank" rel="noopener">See it on Facebook</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h">Patches made, patches sewn, gear put back together</h2>
+    <p class="sub">The four things its Facebook page lists, word for word.</p>
+    <ul class="patches">
+      <li class="patch">Custom patches</li>
+      <li class="patch">Patch sewing</li>
+      <li class="patch">Motorcycle riding gear repairs</li>
+      <li class="patch">Leather goods repair</li>
+    </ul>
+    <p class="note">Got a cut that needs a patch on it, or a jacket with a seam coming apart? Call and ask. The list ends with "etc.", so if your job isn't on it, it's still worth asking.</p>
+  </div>
+</section>
+
+<section class="reach" aria-labelledby="reach-h">
+  <div class="wrap reach-in">
+    <div>
+      <h2 id="reach-h">Call before you ride over</h2>
+      <p>The shop lists Barberton, Ohio, but no street address or hours, so call first to find out where and when to bring your gear.</p>
+    </div>
+    <div>
+      <a class="phone" href="tel:+12342088687">(234) 208-8687</a>
+      <dl>
+        <dt>Town</dt><dd>Barberton, Ohio</dd>
+        <dt>Facebook</dt><dd><a href="https://www.facebook.com/people/Cuts-Patches-Biker-Shop/100057634111733/" target="_blank" rel="noopener">Cuts &amp; Patches Biker Shop</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Cuts &amp; Patches Biker Shop, Barberton, Ohio, (234) 208-8687. Practice design for Cuts &amp; Patches Biker Shop by Soliman A., University of Akron, not the official website.</p>
+  </div>
+</footer>
+
+<div class="callbar"><span>Patches and gear repair<br>in Barberton</span><a href="tel:+12342088687">Call now</a></div>
+</body>
+</html>

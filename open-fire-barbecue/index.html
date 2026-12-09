@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Open Fire Barbecue &amp; Catering | Barberton, Ohio (practice design)</title>
+<meta name="description" content="Practice design for Open Fire Barbecue &amp; Catering in Barberton, Ohio: traditional southern-style BBQ in Northeast Ohio and event catering. Email zdelta781@hotmail.com.">
+<meta name="theme-color" content="#2a211d">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ultra&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e4c6a8; --paper-lt:#efd9c2; --char:#2a211d; --red:#9c2f36; --ember:#f08a24; --smoke:#8d857f; --muted:#5a4639;
+  --display:"Ultra",Georgia,serif; --body:"Work Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:1.125rem;line-height:1.6;color:var(--char);background:var(--paper);
+  background-image:repeating-linear-gradient(96deg,rgba(255,255,255,.06) 0 2px,transparent 2px 9px),repeating-linear-gradient(4deg,rgba(90,60,40,.05) 0 1px,transparent 1px 13px);
+  -webkit-text-size-adjust:100%}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2{font-family:var(--display);font-weight:400;margin:0;line-height:1.02;text-wrap:balance}
+p{margin:0 0 1rem;max-width:60ch}
+.demo-bar{background:var(--char);color:#eadccb;font-size:.9375rem;text-align:center;padding:.6rem 1rem;line-height:1.35}
+.demo-bar a{color:#f3b27a;font-weight:600}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:end;padding:3.5rem 1.25rem 0}
+.hero h1{font-size:clamp(2.6rem,7vw,5.4rem);color:var(--char);letter-spacing:-.01em}
+.hero h1 span{display:block}
+.hero .where{font-weight:600;color:var(--muted);margin:0 0 1rem;font-size:1.05rem}
+.lede{font-size:1.25rem;margin:1.4rem 0 1.6rem}
+.lede q{quotes:"\201C" "\201D"}
+.lede small{display:block;font-size:.95rem;color:var(--muted);margin-top:.35rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.5rem}
+.btn{display:inline-block;padding:.85rem 1.35rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--char)}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.btn.main:hover{background:#7f242b;border-color:#7f242b}
+.btn.alt:hover{background:var(--char);color:var(--paper-lt)}
+.fire{width:100%;max-width:440px;justify-self:center;display:block}
+.smoke path{fill:none;stroke:var(--smoke);stroke-width:7;stroke-linecap:round;opacity:.55}
+@media (prefers-reduced-motion:no-preference){
+  .smoke path{animation:rise 9s ease-in-out infinite}
+  .smoke path:nth-child(2){animation-delay:-3s}
+  .smoke path:nth-child(3){animation-delay:-6s}
+  .flame{transform-origin:50% 100%;transform-box:fill-box;animation:lick 2.6s ease-in-out infinite alternate}
+}
+@keyframes rise{0%{transform:translateY(30px);opacity:0}25%{opacity:.6}100%{transform:translateY(-60px);opacity:0}}
+@keyframes lick{from{transform:scaleY(1)}to{transform:scaleY(1.07) skewX(-2deg)}}
+
+/* ground line where the fire sits */
+.pit{height:18px;background:var(--char);margin-top:-4px}
+
+/* how you get it */
+.get{background:var(--paper-lt);padding:4rem 0}
+.get h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:1.2rem}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:1.8rem}
+.ways h3{font-family:var(--display);font-weight:400;font-size:1.6rem;margin:0 0 .4rem;color:var(--red)}
+.ways p{margin:0}
+.note{border-left:6px solid var(--ember);padding:.2rem 0 .2rem 1.1rem;margin-top:2.5rem;max-width:62ch}
+
+/* parcel */
+.cater{padding:4.5rem 0 5rem}
+.parcel{position:relative;max-width:760px;margin:0 auto;background:var(--paper-lt);padding:3.2rem 2.4rem 4.6rem;
+  box-shadow:0 2px 0 #c9a786,0 18px 30px -18px rgba(42,33,29,.45);transform:rotate(-1deg)}
+.parcel::before,.parcel::after{content:"";position:absolute;background:#b08657;
+  background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.25) 0 3px,transparent 3px 6px)}
+.parcel::before{left:0;right:0;bottom:2.2rem;height:7px}
+.parcel::after{top:0;bottom:0;right:5rem;width:7px}
+.knot{position:absolute;right:calc(5rem - 13px);bottom:calc(2.2rem - 13px);width:33px;height:33px;border-radius:50%;background:#9c7347;box-shadow:inset 0 0 0 5px #b08657;z-index:2}
+.parcel>*{position:relative;z-index:1}
+.parcel .inner{padding:1rem 1.2rem;max-width:30rem}
+.parcel h2{font-size:clamp(1.9rem,4.2vw,2.8rem);margin-bottom:.8rem}
+.mail{font-size:clamp(1.05rem,2.6vw,1.35rem);font-weight:600;word-break:break-word}
+.stamp{display:inline-block;margin-top:1rem;font-family:var(--display);color:var(--red);border:3px solid var(--red);padding:.25rem .7rem;transform:rotate(-4deg);font-size:1.05rem}
+
+footer{background:var(--char);color:#eadccb;padding:2.2rem 0 5.5rem;font-size:.95rem}
+footer p{max-width:none}
+footer a{color:#f3b27a}
+.callbar{display:none}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding-top:2.2rem;gap:1rem}
+  .fire{max-width:300px;order:-1}
+  .ways{grid-template-columns:1fr;gap:1.6rem}
+  .parcel{padding:2.4rem 1.2rem 2rem;transform:none}
+  .parcel::after{right:2rem}
+  .knot{right:calc(2rem - 13px)}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--red);color:#fff;
+    justify-content:center;padding:.9rem 1rem;font-weight:600;text-decoration:none;box-shadow:0 -4px 12px rgba(0,0,0,.2)}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Practice design for Open Fire Barbecue &amp; Catering by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
+
+<header class="wrap hero">
+  <div>
+    <p class="where">Barberton, Ohio</p>
+    <h1><span>Open Fire</span><span>Barbecue</span><span>&amp; Catering</span></h1>
+    <p class="lede"><q>Traditional southern-style bbq brought right here to NE Ohio.</q><small>That's how the shop puts it on its Facebook page.</small></p>
+    <div class="btns">
+      <a class="btn main" href="mailto:zdelta781@hotmail.com?subject=Catering%20question">Email about catering</a>
+      <a class="btn alt" href="https://www.facebook.com/openfirebarbecue/" target="_blank" rel="noopener">See it on Facebook</a>
+    </div>
+  </div>
+  <svg class="fire" viewBox="0 0 400 420" role="img" aria-label="A drawing of a log fire with smoke rising">
+    <g class="smoke">
+      <path d="M170 210 C140 170 200 140 170 100 C150 70 185 45 175 20"/>
+      <path d="M205 200 C235 160 180 130 215 90 C240 60 205 40 220 10"/>
+      <path d="M240 215 C270 180 230 150 255 115 C275 85 250 60 262 35"/>
+    </g>
+    <path class="flame" d="M200 380 C120 370 130 300 165 260 C170 290 185 295 190 280 C180 240 205 210 230 190 C225 230 270 250 265 300 C285 290 285 270 282 255 C310 290 300 370 200 380Z" fill="#f08a24"/>
+    <path class="flame" d="M202 378 C160 372 165 330 185 305 C190 325 200 325 205 315 C205 295 220 280 232 270 C230 300 260 315 250 350 C245 372 225 378 202 378Z" fill="#f6c143"/>
+    <rect x="70" y="360" width="270" height="34" rx="17" fill="#5a3a26" transform="rotate(-9 205 377)"/>
+    <rect x="70" y="360" width="270" height="34" rx="17" fill="#6d4630" transform="rotate(9 205 377)"/>
+    <circle cx="82" cy="398" r="12" fill="#c49a6c" transform="rotate(9 205 377)"/>
+    <circle cx="328" cy="398" r="12" fill="#c49a6c" transform="rotate(-9 205 377)"/>
+  </svg>
+</header>
+<div class="pit" aria-hidden="true"></div>
+
+<main>
+  <section class="get">
+    <div class="wrap">
+      <h2>Pick it up your way</h2>
+      <p>The Facebook page lists two ways to get your order.</p>
+      <div class="ways">
+        <div><h3>Takeout</h3><p>Listed on the page as a service option.</p></div>
+        <div><h3>Curbside pickup</h3><p>Also listed there, for when you&rsquo;d rather wait in the car.</p></div>
+      </div>
+      <p class="note">On November 26 the shop posted a thank-you to everyone who trusted it with their Thanksgiving dinner. For where and when to pick up, check the Facebook page or send an email.</p>
+    </div>
+  </section>
+
+  <section class="cater wrap" aria-labelledby="cater-h">
+    <div class="parcel">
+      <span class="knot" aria-hidden="true"></span>
+      <div class="inner">
+        <h2 id="cater-h">Feeding a crowd?</h2>
+        <p>The page says to <q>inquire about event catering</q>, so here's the address to write to. Tell them the date, about how many people, and where it is.</p>
+        <p class="mail"><a href="mailto:zdelta781@hotmail.com?subject=Catering%20question">zdelta781@hotmail.com</a></p>
+        <span class="stamp">Barberton, OH</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Open Fire Barbecue &amp; Catering, Barberton, Ohio. <a href="mailto:zdelta781@hotmail.com">zdelta781@hotmail.com</a> · <a href="https://www.facebook.com/openfirebarbecue/" target="_blank" rel="noopener">Facebook</a></p>
+    <p>Practice design for Open Fire Barbecue &amp; Catering by Soliman A., University of Akron, not the official website.</p>
+  </div>
+</footer>
+<a class="callbar" href="mailto:zdelta781@hotmail.com?subject=Catering%20question">Email about catering</a>
+</body>
+</html>

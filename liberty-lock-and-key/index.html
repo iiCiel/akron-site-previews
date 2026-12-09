@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Liberty Lock &amp; Key | Locksmith in Akron, Ohio (practice design)</title>
+<meta name="description" content="Preview page for Liberty Lock &amp; Key, Akron, Ohio. Automotive, residential and commercial locksmith, per its Facebook page, serving Summit, Portage and Stark counties. Call (330) 289-8268.">
+<meta name="theme-color" content="#17202b">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;600&amp;family=Krona+One&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17202b;
+  --deep:#10161e;
+  --paper:#eef0f2;
+  --paper-2:#dde1e5;
+  --nickel:#b9c1c9;
+  --brass:#c79a3a;
+  --tag:#c8341f;
+  --tag-dark:#a42713;
+  --muted:#4b5662;
+  --display:"Krona One","Verdana",sans-serif;
+  --text:"Geologica","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--text);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-text-size-adjust:100%}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.on-light a:focus-visible{outline-color:var(--tag)}
+svg{max-width:100%}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+
+.demo-bar{background:var(--deep);color:#d4dbe2;font-size:.9375rem;text-align:center;padding:.6rem 1rem;line-height:1.35}
+.demo-bar a{color:var(--brass);font-weight:600}
+
+/* ---------- hero: the lock ---------- */
+.hero{background:var(--ink);color:var(--paper);overflow:hidden}
+.hero-top{max-width:1180px;margin:0 auto;padding:clamp(2rem,5vw,3.75rem) clamp(1.25rem,4vw,2.5rem) 0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:1.5rem clamp(1.5rem,4vw,4rem);align-items:end}
+.where{color:var(--nickel);margin:0 0 .9rem}
+h1{font-size:clamp(2rem,5vw,4rem);letter-spacing:.005em}
+.lede{margin-top:1rem;font-size:clamp(1.05rem,1.8vw,1.25rem);max-width:30em;color:#cfd7de}
+.cta{justify-self:start}
+.btn{display:inline-flex;align-items:center;gap:.7rem;min-height:56px;padding:.55rem 1.6rem;background:var(--tag);color:#fff;font-weight:600;font-size:1.2rem;text-decoration:none;border-radius:4px;box-shadow:0 4px 0 var(--tag-dark);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--tag-dark)}
+.btn svg{width:22px;height:22px;flex:none}
+.hours-line{margin-top:1rem;color:#aab5bf;font-size:1rem}
+
+.lock-wrap{max-width:1180px;margin:0 auto;padding:clamp(1rem,3vw,2rem) clamp(.5rem,3vw,2.5rem) 0}
+.lock{display:block;width:100%;height:auto}
+.lock .stack{animation:rise .5s cubic-bezier(.3,.7,.3,1) both;animation-delay:calc(.5s + var(--n) * .17s)}
+.lock .spr{transform-origin:0 70px;animation:spring .5s cubic-bezier(.3,.7,.3,1) both;animation-delay:calc(.5s + var(--n) * .17s)}
+.lock .key{animation:slide 2.4s cubic-bezier(.22,.61,.36,1) .5s both}
+@keyframes slide{from{transform:translateX(-340px)}to{transform:translateX(0)}}
+@keyframes rise{0%{transform:translateY(calc(var(--dy) * 1px))}70%{transform:translateY(-6px)}100%{transform:translateY(0)}}
+@keyframes spring{0%{transform:scaleY(calc((30 + var(--dy)) / 30))}70%{transform:scaleY(.8)}100%{transform:scaleY(1)}}
+.lock-cap{padding:.75rem 0 1.75rem;color:#aab5bf;font-size:.9375rem;max-width:44em}
+.lock-cap b{color:#fff;font-weight:600}
+
+/* ---------- services: key rack ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+.services{padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+h2{font-size:clamp(1.55rem,3.2vw,2.5rem);max-width:17em}
+.rack{list-style:none;margin:2.25rem 0 0;padding:0;border-top:3px solid var(--ink)}
+.rack li{display:grid;grid-template-columns:minmax(200px,320px) minmax(0,1fr);gap:1rem clamp(1.25rem,4vw,3rem);align-items:center;padding:1.15rem 0;border-bottom:1px solid #b5bdc5}
+.rack svg{width:100%;height:auto;display:block}
+.rack h3{font-size:clamp(1.15rem,2vw,1.5rem)}
+.rack p{margin-top:.3rem;color:var(--muted)}
+.svc-note{margin-top:1.75rem;font-size:1.1875rem;max-width:36em}
+.svc-note a{font-weight:600;text-underline-offset:.25em}
+
+/* ---------- about: key tags ---------- */
+.about{background:var(--paper-2);padding:clamp(3rem,6vw,5rem) 0}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.about p{margin-top:1rem;max-width:32em}
+.big{font-family:var(--display);font-size:clamp(3.4rem,8vw,6rem);line-height:1;color:var(--ink)}
+.big small{display:block;font-family:var(--text);font-size:1rem;color:var(--muted);margin-top:.5rem;font-weight:600}
+.tags{list-style:none;margin:1.75rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.9rem 1rem}
+.tags li{position:relative;background:var(--tag);color:#fff;font-weight:600;font-size:1.0625rem;min-height:48px;display:flex;align-items:center;padding:.4rem 1.2rem .4rem 2.6rem;clip-path:polygon(0 50%,22px 0,100% 0,100% 100%,22px 100%);}
+.tags li::before{content:"";position:absolute;left:18px;top:50%;width:11px;height:11px;margin-top:-5.5px;border-radius:50%;background:var(--paper-2)}
+.tags-lead{margin-top:1.5rem;font-weight:600}
+
+/* ---------- contact ---------- */
+.visit{background:var(--ink);color:var(--paper);padding:clamp(3rem,7vw,5.5rem) 0}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.visit h2{font-size:clamp(1.9rem,4.2vw,3.2rem)}
+.visit p{margin-top:1rem;color:#cfd7de;max-width:30em}
+.visit .acts{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:.9rem 1.6rem;align-items:center}
+.link{font-weight:600;text-underline-offset:.28em;text-decoration-thickness:2px;display:inline-flex;align-items:center;min-height:44px}
+.link:hover{color:var(--brass)}
+.fob{background:var(--paper);color:var(--ink);border-radius:18px 18px 18px 18px;padding:1.75rem clamp(1.4rem,3vw,2.25rem) 2rem;position:relative;max-width:420px;justify-self:center;width:100%}
+.fob::before{content:"";display:block;width:54px;height:54px;border-radius:50%;background:var(--ink);margin:0 auto 1.1rem;box-shadow:inset 0 0 0 8px var(--nickel)}
+.fob h3{font-size:1.25rem;text-align:center}
+.fob dl{margin:1.1rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:.55rem 1.2rem;font-size:1.0625rem}
+.fob dt{font-weight:600}
+.fob dd{margin:0;text-align:right}
+
+footer{background:var(--deep);color:#a3afba;padding:1.5rem 0 2rem;font-size:.9375rem}
+footer p{max-width:46em}
+.callbar{display:none}
+
+@media (max-width:860px){
+  .hero-top,.about-grid,.visit-grid{grid-template-columns:minmax(0,1fr)}
+  .lock-wrap{padding-left:0;padding-right:0;overflow:hidden}
+  .lock{width:165%;max-width:none;margin-left:-52%}
+}
+@media (max-width:640px){
+  body{padding-bottom:76px}
+  .rack li{grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:.9rem}
+  .cta .btn{width:100%;justify-content:center}
+  .cta{justify-self:stretch}
+  .lock-cap{padding-left:1.25rem;padding-right:1.25rem}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--ink);border-top:3px solid var(--tag);padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));gap:.75rem;align-items:center;justify-content:space-between}
+  .callbar span{color:#cfd7de;font-size:.95rem;line-height:1.2}
+  .callbar a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 1.25rem;background:var(--tag);color:#fff;font-weight:600;font-size:1.15rem;text-decoration:none;border-radius:4px;white-space:nowrap}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .lock .stack,.lock .spr,.lock .key{animation:none}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Practice design for Liberty Lock &amp; Key by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
+
+<header class="hero">
+  <div class="hero-top">
+    <div>
+      <p class="where">Locksmith in Akron, Ohio</p>
+      <h1>Liberty Lock &amp; Key</h1>
+      <p class="lede">Automotive, residential and commercial locksmith, serving Summit, Portage and Stark counties, per its Facebook page.</p>
+    </div>
+    <div class="cta">
+      <a class="btn" href="tel:+13302898268"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (330) 289-8268</a>
+      <p class="hours-line">Call for hours.</p>
+    </div>
+  </div>
+
+  <div class="lock-wrap">
+    <svg class="lock" viewBox="-160 30 720 290" role="img" aria-label="Cross-section of a pin tumbler lock with a key sliding in and lifting five pin stacks to the shear line">
+      <defs>
+        <linearGradient id="nick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e8ec"/><stop offset=".5" stop-color="#aab4be"/><stop offset="1" stop-color="#7e8a96"/></linearGradient>
+        <linearGradient id="brs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2bd6a"/><stop offset=".55" stop-color="#c79a3a"/><stop offset="1" stop-color="#8f6a1c"/></linearGradient>
+        <linearGradient id="blade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f5f7"/><stop offset=".5" stop-color="#bcc5cd"/><stop offset="1" stop-color="#8d98a3"/></linearGradient>
+        <g id="coil"><path d="M0 70 L9 75 L-9 80 L9 85 L-9 90 L9 95 L0 100" fill="none" stroke="#9aa5b0" stroke-width="2.4" stroke-linejoin="round"/></g>
+      </defs>
+
+      <!-- housing and plug -->
+      <rect x="40" y="50" width="500" height="270" rx="8" fill="url(#nick)"/>
+      <rect x="40" y="150" width="494" height="150" fill="url(#brs)"/>
+      <!-- chambers + keyway cavity -->
+      <g fill="#0c1218">
+        <rect x="137" y="70" width="26" height="128"/><rect x="207" y="70" width="26" height="128"/><rect x="277" y="70" width="26" height="128"/><rect x="347" y="70" width="26" height="128"/><rect x="417" y="70" width="26" height="128"/>
+        <rect x="40" y="198" width="458" height="66"/>
+      </g>
+      <!-- springs (top fixed at the housing) -->
+      <use class="spr" href="#coil" x="150" style="--dy:36;--n:0"/>
+      <use class="spr" href="#coil" x="220" style="--dy:54;--n:1"/>
+      <use class="spr" href="#coil" x="290" style="--dy:28;--n:2"/>
+      <use class="spr" href="#coil" x="360" style="--dy:46;--n:3"/>
+      <use class="spr" href="#coil" x="430" style="--dy:34;--n:4"/>
+      <!-- pin stacks: driver pin (nickel) over key pin (brass) -->
+      <g class="stack" style="--dy:36;--n:0"><rect x="139" y="100" width="22" height="50" fill="#c9d1d8"/><path d="M139 150 H161 V226 L150 236 L139 226 Z" fill="#c79a3a"/></g>
+      <g class="stack" style="--dy:54;--n:1"><rect x="209" y="100" width="22" height="50" fill="#c9d1d8"/><path d="M209 150 H231 V208 L220 218 L209 208 Z" fill="#c79a3a"/></g>
+      <g class="stack" style="--dy:28;--n:2"><rect x="279" y="100" width="22" height="50" fill="#c9d1d8"/><path d="M279 150 H301 V234 L290 244 L279 234 Z" fill="#c79a3a"/></g>
+      <g class="stack" style="--dy:46;--n:3"><rect x="349" y="100" width="22" height="50" fill="#c9d1d8"/><path d="M349 150 H371 V216 L360 226 L349 216 Z" fill="#c79a3a"/></g>
+      <g class="stack" style="--dy:34;--n:4"><rect x="419" y="100" width="22" height="50" fill="#c9d1d8"/><path d="M419 150 H441 V228 L430 238 L419 228 Z" fill="#c79a3a"/></g>
+      <!-- shear line -->
+      <line x1="40" y1="150" x2="534" y2="150" stroke="#c8341f" stroke-width="2" stroke-dasharray="8 6"/>
+      <text x="130" y="142" text-anchor="end" font-family="Geologica,sans-serif" font-size="13" font-weight="600" fill="#17202b">shear line</text>
+      <!-- key -->
+      <g class="key">
+        <circle cx="-92" cy="231" r="58" fill="url(#nick)"/>
+        <circle cx="-92" cy="231" r="44" fill="#c8341f"/>
+        <circle cx="-92" cy="231" r="13" fill="#17202b"/>
+        <rect x="-44" y="206" width="30" height="50" fill="url(#blade)"/>
+        <path d="M -20 200 H 120 L 138 226 H 164 L 168 200 H 202 L 208 208 H 234 L 238 200 H 272 L 278 234 H 304 L 308 200 H 342 L 348 216 H 374 L 378 200 H 412 L 418 228 H 444 L 448 200 H 462 L 478 214 L 478 262 H -20 Z" fill="url(#blade)" stroke="#6f7b87" stroke-width="1"/>
+        <path d="M -10 222 H 440 M -10 246 H 470" stroke="#7d8995" stroke-width="1.2" fill="none"/>
+      </g>
+    </svg>
+    <p class="lock-cap"><b>How a key works.</b> Each cut on the key sets one pin stack so the split between its two pins lands on the shear line. Line them all up and the plug turns. Illustration.</p>
+  </div>
+</header>
+
+<main class="on-light">
+<section class="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <h2 id="svc-h">Cars, homes and businesses.</h2>
+    <ul class="rack">
+      <li>
+        <svg viewBox="0 0 240 60" role="img" aria-label="Car key with a fob head"><rect x="2" y="6" width="94" height="48" rx="16" fill="#c8341f"/><circle cx="24" cy="30" r="8" fill="#17202b"/><rect x="44" y="22" width="14" height="16" rx="4" fill="#f4d9d3"/><rect x="64" y="22" width="14" height="16" rx="4" fill="#f4d9d3"/><path transform="translate(96,13)" d="M 0 6 H 30 L 33 12 H 39 L 42 6 H 46 L 49 20 H 55 L 58 6 H 62 L 65 10 H 71 L 74 6 H 78 L 81 18 H 87 L 90 6 H 94 L 97 14 H 103 L 106 6 H 110 L 118 14 V 34 H 0 Z" fill="#aab4be" stroke="#6f7b87"/></svg>
+        <div><h3>Automotive</h3><p>Locksmith work for cars.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 240 60" role="img" aria-label="House key with a round head"><circle cx="40" cy="30" r="27" fill="#b9c1c9" stroke="#6f7b87"/><circle cx="40" cy="30" r="9" fill="#eef0f2" stroke="#6f7b87"/><path transform="translate(66,13)" d="M 0 6 H 30 L 33 16 H 39 L 42 6 H 46 L 49 10 H 55 L 58 6 H 62 L 65 19 H 71 L 74 6 H 78 L 81 13 H 87 L 90 6 H 94 L 97 18 H 103 L 106 6 H 110 L 118 14 V 34 H 0 Z" fill="#c79a3a" stroke="#8f6a1c"/></svg>
+        <div><h3>Residential</h3><p>Locksmith work for homes.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 240 60" role="img" aria-label="Business key with a square head"><rect x="4" y="5" width="74" height="50" rx="3" fill="#17202b"/><rect x="12" y="13" width="58" height="34" rx="2" fill="none" stroke="#b9c1c9" stroke-width="2"/><circle cx="24" cy="30" r="6" fill="#eef0f2"/><path transform="translate(78,13)" d="M 0 6 H 30 L 33 11 H 39 L 42 6 H 46 L 49 18 H 55 L 58 6 H 62 L 65 15 H 71 L 74 6 H 78 L 81 9 H 87 L 90 6 H 94 L 97 19 H 103 L 106 6 H 110 L 118 14 V 34 H 0 Z" fill="#aab4be" stroke="#6f7b87"/></svg>
+        <div><h3>Commercial</h3><p>Locksmith work for businesses.</p></div>
+      </li>
+    </ul>
+    <p class="svc-note">Not sure which one fits? <a href="tel:+13302898268">Call (330) 289-8268</a> and describe what you need.</p>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div>
+      <div class="big" aria-hidden="true">15+<small>years of experience, per its Facebook page</small></div>
+    </div>
+    <div>
+      <h2 id="about-h">A locksmith for three counties.</h2>
+      <p>Liberty Lock &amp; Key describes itself on Facebook as an automotive, residential and commercial locksmith with 15+ years of experience.</p>
+      <p class="tags-lead">Serving</p>
+      <ul class="tags"><li>Summit County</li><li>Portage County</li><li>Stark County</li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="visit" aria-labelledby="visit-h">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 id="visit-h">Call for hours.</h2>
+      <p>Liberty Lock &amp; Key is based in Akron and serves Summit, Portage and Stark counties, per its Facebook page. Call to reach it.</p>
+      <div class="acts">
+        <a class="btn" href="tel:+13302898268"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (330) 289-8268</a>
+        <a class="link" href="https://www.facebook.com/libertylockohio/" target="_blank" rel="noopener">Liberty Lock &amp; Key on Facebook</a>
+      </div>
+    </div>
+    <div class="fob">
+      <h3>Reach Liberty</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+13302898268">(330) 289-8268</a></dd>
+        <dt>Based in</dt><dd>Akron, Ohio</dd>
+        <dt>Serves</dt><dd>Summit, Portage, Stark</dd>
+        <dt>Hours</dt><dd>Call for hours</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Practice design for Liberty Lock &amp; Key by Soliman A., University of Akron, not the official website. Built from the business's public Facebook page; the lock and keys are illustrations.</p>
+  </div>
+</footer>
+
+<div class="callbar"><span>Liberty Lock &amp; Key</span><a href="tel:+13302898268">Call now</a></div>
+</body>
+</html>

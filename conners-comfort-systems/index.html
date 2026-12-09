@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Conners Comfort Systems | Cuyahoga Falls, Ohio (practice design)</title>
+<meta name="description" content="Preview page for Conners Comfort Systems, 4111 State Rd, Cuyahoga Falls, Ohio. Heating and air conditioning. Call (330) 922-0571.">
+<meta name="theme-color" content="#241a33">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800&family=Radio+Canada:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f2f8;
+  --paper-2:#ebe4f0;
+  --ink:#241a33;
+  --ink-2:#17101f;
+  --muted:#554866;
+  --grid:#cdc2d9;
+  --zone:#c9e04a;
+  --hot:#d9461f;
+  --cold:#5a3fc4;
+  --display:"Gabarito","Trebuchet MS",sans-serif;
+  --text:"Radio Canada","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--text);font-size:1.0625rem;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-text-size-adjust:100%}
+::selection{background:var(--zone);color:var(--ink)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--cold);outline-offset:3px}
+.dark a:focus-visible{outline-color:var(--zone)}
+svg{max-width:100%}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.04;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+
+.demo-bar{background:var(--ink-2);color:#ddd5e8;font-size:.9375rem;text-align:center;padding:.6rem 1rem;line-height:1.35}
+.demo-bar a{color:var(--zone);font-weight:700}
+
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+
+/* hero */
+.hero{border-bottom:2px solid var(--ink)}
+.hero-in{max-width:1160px;margin:0 auto;padding:clamp(1.75rem,4vw,3.5rem) clamp(1.25rem,4vw,2.5rem) clamp(2rem,4vw,3.5rem);display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.where{font-weight:700;color:var(--muted);margin-bottom:1rem}
+h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.025em}
+.lede{margin-top:1.25rem;font-size:1.2rem;max-width:27em;color:var(--muted)}
+.cta-row{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.7rem;min-height:56px;padding:.5rem 1.5rem;background:var(--ink);color:var(--zone);font-weight:700;font-size:1.25rem;text-decoration:none;border-radius:4px;box-shadow:5px 5px 0 var(--zone),5px 5px 0 2px var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--zone),3px 3px 0 2px var(--ink)}
+.btn svg{width:22px;height:22px;flex:none}
+.link{font-weight:700;text-underline-offset:.28em;text-decoration-thickness:2px;display:inline-flex;align-items:center;min-height:44px}
+.hours-line{margin-top:1.25rem;color:var(--muted);font-size:1rem}
+
+.chart{display:block;width:100%;height:auto}
+.chart text{font-family:var(--text)}
+.chart .ax{font-size:16px;fill:var(--muted);font-weight:600}
+.chart .tag{font-size:16px;font-weight:700}
+.chart .zone-t{font-family:var(--display);font-weight:800;font-size:28px;fill:var(--ink)}
+.chart .zone-s{font-size:16px;fill:var(--ink);font-weight:600}
+.pin-g{animation:drift 3.2s cubic-bezier(.2,.8,.2,1) .3s backwards}
+@keyframes drift{from{transform:translate(-150px,70px)}to{transform:translate(0,0)}}
+.cap{margin-top:.25rem;font-size:.875rem;color:var(--muted)}
+
+/* services as ranges */
+.services{padding:clamp(3rem,6vw,5.5rem) 0}
+.services h2,.visit h2,.about h2{font-size:clamp(1.9rem,3.8vw,3rem);max-width:15em}
+.svc-intro{margin-top:.9rem;max-width:34em;color:var(--muted)}
+.rows{margin:2.25rem 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) minmax(0,1.1fr);gap:.75rem clamp(1rem,3vw,2.5rem);align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--grid)}
+.rows h3{font-size:1.6rem}
+.rows p{color:var(--muted)}
+.track{position:relative;height:18px;border-radius:9px;background:var(--paper-2);border:1px solid var(--grid)}
+.track i{position:absolute;top:-1px;bottom:-1px;border-radius:9px}
+.t-heat i{left:0;width:46%;background:linear-gradient(90deg,var(--cold),#b9a9ee)}
+.t-cool i{right:0;width:46%;background:linear-gradient(90deg,#f3a48a,var(--hot))}
+.t-rep i{left:0;right:0;background:repeating-linear-gradient(90deg,var(--ink) 0 10px,transparent 10px 16px);opacity:.85}
+.track .mid{position:absolute;left:50%;top:-5px;bottom:-5px;width:2px;background:var(--ink)}
+.svc-note{margin-top:2rem;font-size:1.2rem;font-weight:600;max-width:36em}
+.svc-note a{font-weight:700;text-underline-offset:.25em}
+
+/* about */
+.about{background:var(--ink);color:#eee8f5;padding:clamp(3rem,6vw,5rem) 0}
+.about .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.about p{font-size:1.2rem;color:#d9d0e6;max-width:32em}
+.since{margin:0;padding:0;list-style:none;display:grid;gap:.9rem;font-size:1.2rem;font-weight:600}
+.since li{display:flex;gap:.85rem;align-items:center}
+.since li::before{content:"";flex:none;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--zone);box-shadow:0 0 0 3px var(--ink),0 0 0 5px var(--zone)}
+.about .src{margin-top:1.25rem;font-size:.9375rem;color:#b9aecb}
+
+/* visit */
+.visit{padding:clamp(3rem,6vw,5rem) 0}
+.visit-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.city{margin-top:.5rem;font-size:1.25rem;color:var(--muted)}
+.acts{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center}
+.week{border:2px solid var(--ink);border-radius:6px;padding:1.25rem 1.4rem 1rem;background:#fff}
+.week h3{font-size:1.5rem}
+.day{display:grid;grid-template-columns:5.2rem minmax(0,1fr) 7.6rem;gap:.75rem;align-items:center;padding:.5rem 0;border-bottom:1px dashed var(--grid)}
+.day:last-of-type{border-bottom:0}
+.day b{font-weight:700}
+.day .bar{position:relative;height:14px;border-radius:7px;background:var(--paper-2)}
+.day .bar i{position:absolute;top:0;bottom:0;left:16.67%;width:66.67%;background:var(--zone);border:2px solid var(--ink);border-radius:7px}
+.day .t{font-size:.95rem;text-align:right}
+.day.off .t{color:var(--muted)}
+.axis{display:grid;grid-template-columns:5.2rem minmax(0,1fr) 7.6rem;gap:.75rem;font-size:.8125rem;color:var(--muted);margin-top:.25rem}
+.axis div{display:flex;justify-content:space-between}
+.week .fine{margin-top:.9rem;font-size:.9rem;color:var(--muted)}
+
+footer{background:var(--ink-2);color:#b3a8c4;padding:1.5rem 0 2rem;font-size:.9375rem}
+footer p{max-width:46em}
+.callbar{display:none}
+
+@media (max-width:860px){
+  .hero-in,.about .grid,.visit-grid{grid-template-columns:minmax(0,1fr)}
+  .rows li{grid-template-columns:minmax(0,1fr)}
+  .rows li .track{max-width:420px}
+}
+@media (max-width:640px){
+  body{font-size:1.0625rem;padding-bottom:78px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--ink);border-top:3px solid var(--zone);padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));gap:.75rem;align-items:center;justify-content:space-between}
+  .callbar span{color:#ddd5e8;font-size:1rem;line-height:1.2}
+  .callbar a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 1.25rem;background:var(--zone);color:var(--ink);font-weight:700;font-size:1.2rem;text-decoration:none;border-radius:4px;white-space:nowrap}
+  .cta-row .btn{width:100%;justify-content:center}
+  .day,.axis{grid-template-columns:3.6rem minmax(0,1fr) 5.6rem}
+  .day .t{font-size:.875rem}
+  .week{padding:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .pin-g{animation:none}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Practice design for Conners Comfort Systems by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
+
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="where">Heating and air conditioning in Cuyahoga Falls, Ohio</p>
+      <h1>Too cold?<br>Too warm?<br>Call Conners.</h1>
+      <p class="lede">Conners Comfort Systems is on State Road in Cuyahoga Falls. Tap to call and talk through what your heating or cooling is doing.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+13309220571"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (330) 922-0571</a>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Conners%20Comfort%20Systems%2C%204111%20State%20Rd%2C%20Cuyahoga%20Falls%2C%20OH%2044223" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <p class="hours-line">Call for hours</p>
+    </div>
+    <figure style="margin:0">
+      <svg class="chart" viewBox="0 0 540 430" role="img" aria-label="A comfort chart: temperature runs left to right, humidity bottom to top. A highlighted zone in the middle is marked comfortable.">
+        <defs>
+          <clipPath id="plot"><rect x="56" y="16" width="470" height="366"/></clipPath>
+        </defs>
+        <rect x="56" y="16" width="470" height="366" fill="#fff" stroke="#241a33" stroke-width="2"/>
+        <g clip-path="url(#plot)" stroke="#cdc2d9" stroke-width="1">
+          <path d="M103 16V382M150 16V382M197 16V382M244 16V382M291 16V382M338 16V382M385 16V382M432 16V382M479 16V382"/>
+          <path d="M56 61H526M56 106H526M56 151H526M56 196H526M56 241H526M56 286H526M56 331H526"/>
+        </g>
+        <g clip-path="url(#plot)" fill="none" stroke="#554866" stroke-width="1.6">
+          <path d="M56 382Q300 282 526 50"/>
+          <path d="M56 382Q300 303 526 120" />
+          <path d="M56 382Q300 321 526 180"/>
+          <path d="M56 382Q300 338 526 234"/>
+          <path d="M56 382Q300 352 526 282"/>
+          <path d="M56 382Q300 365 526 326"/>
+        </g>
+        <!-- cold and hot washes -->
+        <rect x="57" y="17" width="110" height="364" fill="#5a3fc4" opacity=".1"/>
+        <rect x="415" y="17" width="110" height="364" fill="#d9461f" opacity=".1"/>
+        <!-- comfort zone -->
+        <path d="M178 262C186 226 242 206 298 212C358 218 410 240 406 282C402 322 352 346 292 344C226 342 170 310 178 262Z" fill="#c9e04a" stroke="#241a33" stroke-width="2.5"/>
+        <text class="zone-t" x="292" y="274" text-anchor="middle">Comfortable</text>
+        <text class="zone-s" x="292" y="300" text-anchor="middle">where you want to be</text>
+        <text class="tag" x="68" y="40" fill="#3d2a96">furnace weather</text>
+        <text class="tag" x="514" y="40" text-anchor="end" fill="#a8320f">AC weather</text>
+        <!-- house marker drifting into the zone -->
+        <g class="pin-g">
+          <circle cx="292" cy="170" r="11" fill="#241a33"/>
+          <circle cx="292" cy="170" r="4.5" fill="#c9e04a"/>
+          <path d="M292 181V212" stroke="#241a33" stroke-width="2.5"/>
+        </g>
+        <!-- axes -->
+        <text class="ax" x="291" y="418" text-anchor="middle">Temperature</text>
+        <text class="ax" x="56" y="418">colder</text>
+        <text class="ax" x="526" y="418" text-anchor="end">warmer</text>
+        <text class="ax" transform="translate(22 199) rotate(-90)" text-anchor="middle">Humidity</text>
+        <text class="ax" transform="translate(22 366) rotate(-90)" text-anchor="start">drier</text>
+        <text class="ax" transform="translate(22 16) rotate(-90)" text-anchor="end">muggier</text>
+      </svg>
+      <figcaption class="cap">An illustration of a comfort chart, not a measurement.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <h2 id="svc-h">Heat in the cold months. Cool in the warm ones.</h2>
+    <p class="svc-intro">Conners Comfort Systems is listed as a heating and air conditioning contractor. Here is where each kind of call sits on the chart.</p>
+    <ul class="rows">
+      <li>
+        <h3>Heating</h3>
+        <p>Service for your heating system.</p>
+        <div class="track t-heat" aria-hidden="true"><i></i><span class="mid"></span></div>
+      </li>
+      <li>
+        <h3>Air conditioning</h3>
+        <p>Service for your air conditioning.</p>
+        <div class="track t-cool" aria-hidden="true"><i></i><span class="mid"></span></div>
+      </li>
+    </ul>
+    <p class="svc-note">Every home is different. <a href="tel:+13309220571">Call (330) 922-0571</a> to describe what's going on.</p>
+  </div>
+</section>
+
+<section class="about dark" aria-labelledby="about-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="about-h">In business since the nineties.</h2>
+      <p style="margin-top:1rem">According to its Better Business Bureau profile, Conners Comfort Systems has been in business since March 1995. Call to talk through a heating or cooling problem.</p>
+      <p class="src">Business start date per its BBB profile.</p>
+    </div>
+    <ul class="since">
+      <li>Heating and air conditioning</li>
+      <li>In business since 1995 (per BBB)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="visit" aria-labelledby="visit-h">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 id="visit-h">4111 State Rd</h2>
+      <p class="city">Cuyahoga Falls, Ohio 44223</p>
+      <div class="acts">
+        <a class="btn" href="tel:+13309220571"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (330) 922-0571</a>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Conners%20Comfort%20Systems%2C%204111%20State%20Rd%2C%20Cuyahoga%20Falls%2C%20OH%2044223" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <p class="hours-line">Call for hours.</p>
+    </div>
+    <div class="week">
+      <h3>Hours</h3>
+      <p style="margin-top:1rem">Call for hours.</p>
+      <p class="fine">Call (330) 922-0571 before you drive over.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Practice design for Conners Comfort Systems by Soliman A., University of Akron, not the official website. The chart is an illustration.</p>
+  </div>
+</footer>
+
+<div class="callbar"><span>Conners Comfort Systems</span><a href="tel:+13309220571">Call now</a></div>
+</body>
+</html>

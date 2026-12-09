@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Amy's Groom Room | Pet grooming in Tallmadge, Ohio (practice design)</title>
+<meta name="description" content="Preview page for Amy's Groom Room, 506 Northwest Ave, Tallmadge, Ohio. A pet groomer; its Facebook page describes one-on-one appointments. Call (330) 255-8268.">
+<meta name="theme-color" content="#2b1740">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&family=Gluten:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2b1740;
+  --plum:#4a2a7a;
+  --night:#1f0f30;
+  --lilac:#f4f0fb;
+  --lilac-2:#e4dcf4;
+  --marigold:#f2b01e;
+  --tan:#e7c79a;
+  --display:"Gluten","Comic Sans MS","Trebuchet MS",sans-serif;
+  --text:"Cabin","Trebuchet MS",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--text);font-size:1.1875rem;line-height:1.55;color:var(--ink);background:var(--lilac);-webkit-text-size-adjust:100%}
+::selection{background:var(--marigold);color:var(--night)}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
+.on-light a:focus-visible,.on-light input:focus-visible{outline-color:var(--plum)}
+svg{max-width:100%}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+
+.demo-bar{background:var(--night);color:#e4dcf4;font-size:.9375rem;text-align:center;padding:.6rem 1rem;line-height:1.35}
+.demo-bar a{color:var(--marigold);font-weight:700}
+
+/* ---------- hero ---------- */
+.hero{background:var(--lilac);padding:2.5rem 0 3.5rem;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,8.4vw,3.7rem);color:var(--ink);letter-spacing:-.01em}
+.hero h1 span{white-space:nowrap}
+.hero .lede{margin-top:1.25rem;font-size:1.3rem;max-width:30em;color:#40295a}
+.cta-row{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
+
+/* the call button is a dog tag */
+.tag{position:relative;display:inline-flex;align-items:center;gap:.8rem;min-height:64px;padding:.7rem 1.5rem .7rem 3.6rem;background:var(--marigold);color:var(--night);font-family:var(--display);font-weight:800;font-size:1.45rem;text-decoration:none;border-radius:18px 34px 34px 18px;transform:rotate(-1.5deg);box-shadow:0 3px 0 #b87f06,0 10px 18px rgba(43,23,64,.22);transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.tag::before{content:"";position:absolute;left:1.05rem;top:50%;width:1.35rem;height:1.35rem;margin-top:-.675rem;border-radius:50%;background:var(--lilac);box-shadow:inset 0 2px 3px rgba(43,23,64,.45)}
+.tag:hover{transform:rotate(0deg) translateY(-2px)}
+.link{font-weight:700;color:var(--plum);text-underline-offset:.25em;text-decoration-thickness:2px;min-height:44px;display:inline-flex;align-items:center}
+
+.dog-wrap{position:relative;max-width:470px;margin-inline:auto;width:100%}
+.dog{display:block;width:100%;height:auto;overflow:visible}
+.fuzz-g{opacity:calc(1 - var(--groom,1))}
+.tidy-g{opacity:var(--groom,1)}
+.groomer{margin-top:.75rem;display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;font-weight:700;color:var(--plum)}
+.groomer input{width:100%;min-height:44px;accent-color:var(--plum);margin:0;background:transparent}
+.groomer span{font-size:1rem}
+.cap{margin-top:.35rem;font-size:.9rem;color:#5a4a70;text-align:center}
+
+/* gingham ribbon */
+.ribbon{height:34px;background:
+  linear-gradient(90deg,rgba(74,42,122,.55) 50%,transparent 50%) 0 0/34px 34px,
+  linear-gradient(0deg,rgba(74,42,122,.55) 50%,transparent 50%) 0 0/34px 34px,
+  #ffffff}
+
+/* ---------- about ---------- */
+.about{padding:4.5rem 0}
+.about-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:3rem;align-items:center}
+.about h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:1.1rem}
+.about p{max-width:34em;color:#3d2756}
+.about p + p{margin-top:1rem}
+.facts{margin:0;padding:0;list-style:none;display:grid;gap:1rem}
+.facts li{background:#fff;border-radius:22px 22px 22px 6px;padding:1.2rem 1.4rem;border:2px solid var(--lilac-2);font-size:1.2rem}
+.facts li strong{display:block;font-family:var(--display);font-size:1.4rem;margin-bottom:.15rem;color:var(--plum)}
+
+/* ---------- visit ---------- */
+.visit{background:var(--night);color:#e4dcf4;padding:4rem 0 4.25rem}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;align-items:center}
+.visit h2{font-size:clamp(1.9rem,3.6vw,2.9rem);color:#fff}
+.visit .city{margin-top:.5rem;font-size:1.3rem}
+.visit .acts{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
+.visit .link{color:var(--marigold)}
+.visit a:focus-visible{outline-color:var(--marigold)}
+.card{background:var(--lilac);color:var(--ink);border-radius:28px;padding:1.75rem 1.9rem;transform:rotate(1.2deg);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.card h3{font-size:1.7rem}
+.card p{margin-top:.6rem;font-size:1.25rem}
+.card .fine{font-size:.98rem;color:#4a3763;margin-top:.9rem}
+
+footer{background:#150a22;color:#bdb0d2;padding:1.5rem 0 2rem;font-size:.9375rem}
+footer p{max-width:46em}
+
+.callbar{display:none}
+
+@media (max-width:860px){
+  .hero-in,.about-grid,.visit-grid{grid-template-columns:minmax(0,1fr)}
+  .hero{padding-top:1.5rem}
+  .dog-wrap{max-width:360px}
+  .about{padding:3rem 0}
+  .card{transform:none}
+}
+@media (max-width:640px){
+  body{font-size:1.125rem;padding-bottom:80px}
+  .tag{width:100%;justify-content:center;font-size:1.35rem}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--night);border-top:3px solid var(--marigold);padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));gap:.75rem;align-items:center;justify-content:space-between;box-shadow:0 -8px 18px rgba(0,0,0,.3)}
+  .callbar span{color:#e4dcf4;font-size:1rem;line-height:1.2}
+  .callbar a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 1.25rem;background:var(--marigold);color:var(--night);font-weight:700;font-size:1.2rem;text-decoration:none;border-radius:26px;white-space:nowrap}
+  .groomer span{font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .tag{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Practice design for Amy's Groom Room by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
+
+<header class="hero on-light">
+  <div class="wrap hero-in">
+    <div>
+      <h1><span>One pet.</span> <span>One appointment.</span></h1>
+      <p class="lede">Amy's Groom Room in Tallmadge is listed as a pet groomer. Its Facebook page describes one-on-one appointments. Call to ask about a time.</p>
+      <div class="cta-row">
+        <a class="tag" href="tel:+13302558268">Call (330) 255-8268</a>
+        <a class="link" href="#visit">Find the groom room</a>
+      </div>
+    </div>
+    <div class="dog-wrap">
+      <svg class="dog" id="dog" viewBox="0 0 420 470" role="img" aria-label="Drawing of a dog wearing a gingham bandana. The slider below changes it from fluffy to freshly groomed.">
+        <defs>
+          <pattern id="gingham" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+            <rect width="30" height="30" fill="#fff"/>
+            <rect width="15" height="30" fill="#4a2a7a" fill-opacity=".5"/>
+            <rect width="30" height="15" fill="#4a2a7a" fill-opacity=".5"/>
+          </pattern>
+        </defs>
+        <ellipse cx="210" cy="456" rx="120" ry="9" fill="#2b1740" opacity=".12"/>
+        <!-- fuzz behind the head, built by script -->
+        <g class="fuzz-g" aria-hidden="true"><path id="fuzz" fill="#d9b585" stroke="#a8693a" stroke-width="3" stroke-linejoin="round" d=""/></g>
+        <!-- ears -->
+        <path d="M108 140C52 128 34 228 66 292c26 34 66-14 72-72z" fill="#a8693a"/>
+        <path d="M312 140c56-12 74 88 42 152-26 34-66-14-72-72z" fill="#a8693a"/>
+        <ellipse cx="210" cy="312" rx="84" ry="34" fill="#e7c79a"/>
+        <ellipse cx="210" cy="200" rx="112" ry="102" fill="#e7c79a"/>
+        <ellipse cx="210" cy="252" rx="58" ry="43" fill="#f8eddc"/>
+        <circle cx="166" cy="190" r="11" fill="#2b1740"/><circle cx="170" cy="186" r="3.4" fill="#fff"/>
+        <circle cx="254" cy="190" r="11" fill="#2b1740"/><circle cx="258" cy="186" r="3.4" fill="#fff"/>
+        <path d="M184 232q26-16 52 0-4 22-26 24-22-2-26-24z" fill="#2b1740"/>
+        <path d="M200 276q10 34 22 0z" fill="#e8607f"/>
+        <path d="M210 256v10M210 266q-14 14-30 4M210 266q14 14 30 4" fill="none" stroke="#2b1740" stroke-width="3.5" stroke-linecap="round"/>
+        <!-- fringe over the eyes, built by script -->
+        <g class="fuzz-g" aria-hidden="true"><path id="fringe" fill="none" stroke="#a8693a" stroke-width="4" stroke-linecap="round" d=""/></g>
+        <!-- bandana -->
+        <path d="M92 322Q210 352 328 322L210 458z" fill="url(#gingham)" stroke="#4a2a7a" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M92 322Q210 352 328 322" fill="none" stroke="#4a2a7a" stroke-width="9" stroke-linecap="round"/>
+        <!-- topknot bow once groomed -->
+        <g class="tidy-g" aria-hidden="true" stroke="#2b1740" stroke-width="3" stroke-linejoin="round">
+          <path d="M210 104L168 80V128z" fill="#f2b01e"/>
+          <path d="M210 104L252 80V128z" fill="#f2b01e"/>
+          <circle cx="210" cy="104" r="11" fill="#f2b01e"/>
+        </g>
+      </svg>
+      <div class="groomer">
+        <span>Fluffy</span>
+        <input id="slider" type="range" min="0" max="100" value="100" aria-label="Fluffy to freshly groomed">
+        <span>Fresh</span>
+      </div>
+      <p class="cap">Illustration. Drag it.</p>
+    </div>
+  </div>
+</header>
+
+<div class="ribbon" aria-hidden="true"></div>
+
+<main>
+<section class="about on-light" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div>
+      <h2 id="about-h">A groom room in Tallmadge.</h2>
+      <p>Amy's Groom Room is at 506 Northwest Ave in Tallmadge. Its Facebook page describes one-on-one grooming appointments and says pets are treated like its own.</p>
+      <p>To ask about a time, call (330) 255-8268.</p>
+    </div>
+    <ul class="facts">
+      <li><strong>One-on-one</strong>One-on-one grooming, per its Facebook page.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 id="visit-h">506 Northwest Ave</h2>
+      <p class="city">Tallmadge, Ohio</p>
+      <div class="acts">
+        <a class="tag" href="tel:+13302558268">Call (330) 255-8268</a>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Amy%27s%20Groom%20Room%2C%20506%20Northwest%20Ave%2C%20Tallmadge%2C%20OH" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Hours</h3>
+      <p>Call for hours.</p>
+      <p class="fine">No hours are listed online, so call before you drive over.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Practice design for Amy's Groom Room by Soliman A., University of Akron, not the official website. Built from its public Facebook page; the dog and bandana are illustrations.</p>
+  </div>
+</footer>
+
+<div class="callbar"><span>Amy's Groom Room</span><a href="tel:+13302558268">Call now</a></div>
+
+<script>
+(function(){
+  var svg=document.getElementById('dog'),slider=document.getElementById('slider'),stage=document.querySelector('.dog-wrap');
+  // deterministic wobble so the fluff looks the same on every load
+  var s=7;function rnd(){s=(s*9301+49297)%233280;return s/233280}
+  var d='',n=64,i,a,r,x,y;
+  for(i=0;i<n;i++){
+    a=i/n*Math.PI*2;
+    r=(i%2?1.2:1.02)+rnd()*.16;
+    x=210+Math.cos(a)*112*r;y=200+Math.sin(a)*102*r;
+    d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);
+  }
+  document.getElementById('fuzz').setAttribute('d',d+'Z');
+  var f='';
+  for(i=0;i<9;i++){
+    x=138+i*18+rnd()*6;
+    f+='M'+x.toFixed(1)+' 112Q'+(x+(rnd()*10-5)).toFixed(1)+' 150 '+(x+(rnd()*14-7)).toFixed(1)+' '+(176+rnd()*20).toFixed(1);
+  }
+  document.getElementById('fringe').setAttribute('d',f);
+  function set(v){stage.style.setProperty('--groom',v/100)}
+  slider.addEventListener('input',function(){set(+slider.value)});
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(still){set(100);return}
+  // one authored moment: the dog arrives fluffy and is groomed over about two seconds
+  set(0);slider.value=0;
+  var t0=null,touched=false;
+  slider.addEventListener('pointerdown',function(){touched=true});
+  function step(t){
+    if(touched)return;
+    if(t0===null)t0=t+500;
+    var p=Math.min(1,Math.max(0,(t-t0)/2200));
+    var e=1-Math.pow(1-p,3);
+    slider.value=Math.round(e*100);set(e*100);
+    if(p<1)requestAnimationFrame(step)
+  }
+  requestAnimationFrame(step);
+})();
+</script>
+</body>
+</html>

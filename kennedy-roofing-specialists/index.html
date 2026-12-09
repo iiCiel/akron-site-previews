@@ -2,248 +2,318 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kennedy Roofing Specialists | Roofing in Barberton, OH</title>
-<meta name="description" content="Kennedy Roofing Specialists at 1832 W Turkeyfoot Lake Rd, Barberton, OH 44203. Family-owned and operated residential and commercial roofing, roof repair and gutter installation in Northeast Ohio. Call (330) 745-7728 for a free quote.">
-<meta property="og:title" content="Kennedy Roofing Specialists">
-<meta property="og:description" content="Family-owned roofing in Barberton: roof replacement, roof repair, commercial roofing and gutters. Call for a free quote.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#f7f4ef">
 <meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Kennedy Roofing Specialists | Barberton, Ohio (practice design)</title>
+<meta name="description" content="Preview page for Kennedy Roofing Specialists, 1832 W Turkeyfoot Lake Rd, Barberton, Ohio. Residential and commercial roofing, roof repair and gutter installation. Call (330) 745-7728.">
+<meta name="theme-color" content="#18222a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Source+Sans+3:wght@400;600&display=swap">
-<style>/* Shared stylesheet. Colors and fonts come from each client's site.json via :root vars. */
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.6 var(--font);-webkit-font-smoothing:antialiased;padding-bottom:72px}
-@media (min-width:760px){body{padding-bottom:0}}
-img{max-width:100%;display:block}
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Staatliches&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#18222a;
+  --slate-2:#22303a;
+  --wall:#2a3a46;
+  --shingle:#3a4650;
+  --zinc:#c9d1d5;
+  --chalk:#6db3ff;
+  --chalk-ink:#1b5aa6;
+  --cap:#f2862b;
+  --cap-deep:#a84e0c;
+  --deck:#e9ebe7;
+  --deck-2:#d9ddd7;
+  --ink:#141c22;
+  --display:"Staatliches","Impact","Arial Narrow",sans-serif;
+  --text:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--text);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--deck);-webkit-text-size-adjust:100%}
+::selection{background:var(--cap);color:var(--ink)}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0 0 .6em;letter-spacing:-.01em}
-h2{font-size:clamp(1.8rem,5vw,2.6rem)}
-svg{width:1.1em;height:1.1em;fill:currentColor;flex:none}
-.wrap{width:min(1100px,100% - 32px);margin-inline:auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--chalk);outline-offset:3px}
+.on-light a:focus-visible{outline-color:var(--chalk-ink)}
+svg{max-width:100%}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1;margin:0;letter-spacing:.015em;text-wrap:balance}
+p{margin:0}
 
-.demo-bar{background:var(--accent);color:var(--accent-text);text-align:center;font-size:.8rem;font-weight:600;padding:6px 16px}
+.demo-bar{background:#0d141a;color:#d3dbe0;font-size:.9375rem;text-align:center;padding:.6rem 1rem;line-height:1.35}
+.demo-bar a{color:var(--cap);font-weight:700}
 
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--text) 10%,transparent)}
-.top-in{display:flex;align-items:center;gap:16px;height:60px}
-.logo{min-width:0;font-family:var(--display);text-decoration:none;font-size:1.1rem;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.top nav{display:none;gap:24px}
-.top nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
-.top nav a:hover{color:var(--text)}
-@media (min-width:760px){.top nav{display:flex}}
+/* ---------- hero ---------- */
+.hero{background:var(--slate);color:var(--deck);position:relative}
+.hero-in{max-width:1180px;margin:0 auto;padding:clamp(2rem,5vw,4rem) clamp(1.25rem,4vw,2.5rem) clamp(3rem,6vw,5rem);display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.where{font-size:1.0625rem;color:var(--chalk);font-weight:700;margin:0 0 1rem}
+h1{font-size:clamp(3.4rem,8.4vw,7rem);letter-spacing:.012em;line-height:.92}
+.lede{margin-top:1.4rem;font-size:clamp(1.15rem,1.9vw,1.35rem);max-width:26em;color:#c9d3d9}
+.cta-row{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.9rem 1.6rem;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.7rem;min-height:58px;padding:.5rem 1.6rem;background:var(--cap);color:var(--ink);font-weight:700;font-size:1.25rem;text-decoration:none;border-radius:4px;box-shadow:0 4px 0 var(--cap-deep);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--cap-deep)}
+.btn svg{width:22px;height:22px;flex:none}
+.link{font-weight:700;text-underline-offset:.28em;text-decoration-thickness:2px;display:inline-flex;align-items:center;min-height:44px}
+.link:hover{color:var(--cap)}
+.on-light .link:hover{color:var(--cap-deep)}
 
-.btn{display:inline-flex;align-items:center;gap:.5em;background:var(--accent);color:var(--accent-text);font-weight:800;text-decoration:none;padding:.85em 1.4em;border-radius:999px;min-height:48px;transition:transform .15s,filter .15s}
-.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.btn-sm{padding:.55em 1.1em;min-height:40px;font-size:.9rem;white-space:nowrap;flex:none}
-.btn-ghost{background:transparent;color:var(--text);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--text) 30%,transparent)}
+.roof-wrap{width:100%;max-width:640px;justify-self:center}
+.roof{display:block;width:100%;height:auto;overflow:visible}
+.roof .lay{transform-box:fill-box;transform-origin:50% 0;animation:lay 2.2s steps(5,end) .3s both}
+@keyframes lay{from{transform:scaleY(1)}to{transform:scaleY(0)}}
+.roof text{font-family:var(--display);font-size:22px;letter-spacing:.06em;fill:var(--chalk)}
+.roof-cap{margin-top:.5rem;font-size:.9375rem;color:#9fb0ba;text-align:center}
 
-.hero{position:relative;padding:72px 0 64px;overflow:hidden;
-  background:
-    linear-gradient(180deg,transparent 40%,var(--bg)),
-    var(--hero-img,none) center/cover,
-    repeating-linear-gradient(135deg,color-mix(in srgb,var(--accent) 9%,transparent) 0 18px,transparent 18px 36px),
-    var(--bg)}
-.hero::after{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--bg) 55%,transparent);z-index:0}
-.hero-in{position:relative;z-index:1}
-.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:800;color:var(--accent);margin:0 0 14px}
-.hero h1{font-size:clamp(2.6rem,11vw,5.6rem)}
-.lede{font-size:1.15rem;color:var(--muted);max-width:34ch;margin:0 0 28px}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px}
-.status{margin:22px 0 0;font-weight:600;color:var(--muted);min-height:1.6em;display:flex;align-items:center;gap:8px}
-.dot{width:10px;height:10px;border-radius:50%;background:#c2524a;display:inline-block}
-.dot.open{background:#4caf6e;box-shadow:0 0 0 4px rgba(76,175,110,.2)}
-@media (min-width:760px){.hero{padding:120px 0 100px}}
+/* shingle fringe at the foot of the hero */
+.fringe{position:absolute;left:0;right:0;bottom:-28px;height:28px;z-index:2;pointer-events:none}
+.fringe i{position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,var(--slate) 0 44px,transparent 44px 52px)}
+.fringe i:first-child{top:0}
+.fringe i:last-child{top:14px;background-position:26px 0}
 
-.section{padding:64px 0}
-.section.alt{background:var(--surface)}
-.svc-list{list-style:none;padding:0;margin:0;display:grid;gap:4px 48px}
-@media (min-width:760px){.svc-list{grid-template-columns:1fr 1fr}}
-.svc{padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 10%,transparent)}
-.svc-top{display:flex;align-items:baseline;gap:10px}
-.svc h3{font-family:var(--font);font-weight:800;font-size:1.1rem;margin:0}
-.dots{flex:1;border-bottom:2px dotted color-mix(in srgb,var(--text) 25%,transparent);transform:translateY(-4px)}
-.svc strong{color:var(--accent);font-size:1.15rem}
-.svc p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
-.dur{white-space:nowrap}
-.note{color:var(--muted);font-size:.85rem;margin-top:20px}
-.menu-section{font-family:var(--display);font-size:1.3rem;color:var(--accent);margin:36px 0 4px;text-transform:uppercase;letter-spacing:.06em}
-.menu-section:first-of-type{margin-top:8px}
+/* ---------- services ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+.services{padding:clamp(4rem,8vw,7rem) 0 clamp(3rem,6vw,5rem)}
+.svc-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+.services h2,.about h2{font-size:clamp(2.6rem,5.2vw,4.2rem)}
+.svc-intro{margin-top:1rem;max-width:24em;color:#33424c}
+.svc-side{position:sticky;top:1.5rem}
+.svc{list-style:none;margin:0;padding:0}
+.svc li{display:grid;grid-template-columns:76px 1fr;column-gap:1.25rem;padding:1.6rem 0 1.7rem;border-top:3px dashed var(--chalk-ink);align-items:start}
+.svc li:last-child{border-bottom:3px dashed var(--chalk-ink)}
+.svc svg{width:76px;height:auto;display:block}
+.svc h3{font-size:2rem}
+.svc p{margin-top:.35rem;color:#33424c;max-width:32em}
+.svc .src{display:block;margin-top:.35rem;font-size:.9375rem;color:#4a5963}
+.svc-note{margin-top:1.6rem;font-size:1.15rem;font-weight:500}
+.svc-note a{font-weight:700;text-underline-offset:.25em}
 
-.two-col{display:grid;gap:48px}
-@media (min-width:860px){.two-col{grid-template-columns:1fr 1fr;align-items:start}}
-.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
-.chips li{border:1px solid color-mix(in srgb,var(--accent) 50%,transparent);color:var(--accent);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600}
-.one-col{max-width:720px}
-.reviews{display:grid;gap:16px;align-content:start}
-.rating{display:flex;align-items:center;gap:10px;text-decoration:none;background:var(--bg);border-radius:16px;padding:18px 22px;border-left:4px solid var(--accent)}
-.rating svg{width:28px;height:28px;color:var(--accent)}
-.rating strong{font-family:var(--display);font-size:1.8rem;line-height:1}
-.rating span{color:var(--muted);font-size:.9rem}
-.review{margin:0;background:var(--bg);border-radius:16px;padding:20px 22px;border-left:4px solid var(--accent)}
-.review blockquote{margin:0 0 8px;font-size:1.05rem}
-.review figcaption{color:var(--muted);font-size:.85rem}
+/* ---------- about ---------- */
+.about{background:var(--deck-2);padding:clamp(3.5rem,7vw,6rem) 0}
+.about-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.sq{display:block;width:100%;max-width:340px;height:auto;margin:0 auto;filter:drop-shadow(0 10px 14px rgba(20,28,34,.25))}
+.about p{margin-top:1rem;max-width:34em}
+.facts{list-style:none;margin:1.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.facts li{background:var(--slate);color:var(--deck);padding:.9rem 1.1rem .9rem 1.1rem;font-family:var(--display);font-size:1.45rem;letter-spacing:.03em;line-height:1.1;border-left:8px solid var(--cap);min-height:56px;display:flex;align-items:center}
 
-.grid-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;padding:8px 0}
-.grid-g img{aspect-ratio:1;object-fit:cover;border-radius:10px}
+/* ---------- visit ---------- */
+.visit{background:var(--slate);color:var(--deck);padding:clamp(3.5rem,7vw,6rem) 0 clamp(3rem,6vw,5rem)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.visit h2{font-size:clamp(2.8rem,6vw,5rem)}
+.visit .city{margin-top:.7rem;font-size:1.3rem;color:var(--chalk);font-weight:700}
+.visit .acts{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.9rem 1.6rem;align-items:center}
+.visit .mail{margin-top:1.4rem;color:#c9d3d9}
+.visit .mail a{font-weight:700;text-underline-offset:.25em}
+.quote{background:var(--deck);color:var(--ink);padding:1.8rem clamp(1.4rem,3vw,2.2rem) 2rem;border-radius:3px;position:relative;box-shadow:0 18px 30px rgba(0,0,0,.35)}
+.quote::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--cap)}
+.quote h3{font-size:2.2rem;margin-top:.5rem}
+.quote p{margin-top:.7rem}
+.quote .tel{display:block;margin-top:1rem;font-family:var(--display);font-size:clamp(2.2rem,4.4vw,3.1rem);letter-spacing:.03em;text-decoration:none;line-height:1;color:var(--ink);padding:.2rem 0}
+.quote .tel:hover{color:var(--cap-deep)}
 
-.hours{width:100%;border-collapse:collapse}
-.hours th,.hours td{text-align:left;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 10%,transparent)}
-.hours th{font-weight:600}
-.hours td{text-align:right;color:var(--muted)}
-.hours tr.today th,.hours tr.today td{color:var(--accent);font-weight:800}
-address{font-style:normal;display:grid;gap:10px;margin-bottom:20px}
-address a{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
-address a:hover{color:var(--accent)}
-.map{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--surface)}
-.map iframe{width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05)}
+footer{background:#0d141a;color:#a4b2bb;padding:1.5rem 0 2rem;font-size:.9375rem}
+footer p{max-width:50em}
 
-.book-band{background:var(--accent);color:var(--accent-text)}
-.band-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
-.band-in h2{margin:0}
-.book-band .btn{background:var(--accent-text);color:var(--accent)}
+.callbar{display:none}
 
-.foot{padding:28px 0;color:var(--muted);font-size:.88rem}
-.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-.foot p{margin:0}
-.socials{display:flex;gap:16px}
-
-.mobile-bar{position:fixed;inset:auto 0 0 0;z-index:30;display:grid;grid-template-columns:1fr 1.3fr 1fr;background:var(--surface);border-top:1px solid color-mix(in srgb,var(--text) 12%,transparent);padding-bottom:env(safe-area-inset-bottom)}
-.mobile-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;text-decoration:none;font-size:.78rem;font-weight:700}
-.mobile-bar a.primary{background:var(--accent);color:var(--accent-text)}
-.mobile-bar svg{width:22px;height:22px}
-@media (min-width:760px){.mobile-bar{display:none}}
-
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media (max-width:860px){
+  .hero-in,.about-grid,.visit-grid,.svc-grid{grid-template-columns:minmax(0,1fr)}
+  .svc-side{position:static}
+  .sq{max-width:240px}
+  .roof-wrap{max-width:520px}
+}
+@media (max-width:640px){
+  body{font-size:1.0625rem;padding-bottom:78px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--slate);border-top:4px solid var(--cap);padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));gap:.75rem;align-items:center;justify-content:space-between;box-shadow:0 -8px 18px rgba(0,0,0,.3)}
+  .callbar span{color:#d3dbe0;font-family:var(--display);font-size:1.35rem;letter-spacing:.04em;line-height:1.05}
+  .callbar a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 1.3rem;background:var(--cap);color:var(--ink);font-weight:700;font-size:1.15rem;text-decoration:none;border-radius:4px;white-space:nowrap}
+  .cta-row .btn{width:100%;justify-content:center}
+  .facts{grid-template-columns:minmax(0,1fr)}
+  .svc li{grid-template-columns:60px 1fr;column-gap:1rem}
+  .svc svg{width:60px}
+  .fringe i{background-image:repeating-linear-gradient(90deg,var(--slate) 0 32px,transparent 32px 38px)}
+  .fringe i:last-child{background-position:18px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .roof .lay{animation:none}
+  .btn{transition:none}
+}
 </style>
-<style>:root{--bg:#f7f4ef;--surface:#e8e1d6;--text:#1f1a16;--muted:#5a5047;--accent:#9c2f1f;--accent-text:#ffffff;--font:'Source Sans 3', system-ui, sans-serif;--display:'Oswald', 'Source Sans 3', sans-serif}</style>
-
 </head>
 <body>
-<div class="demo-bar">Free preview made for Kennedy Roofing Specialists by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
-<header class="top">
-  <div class="wrap top-in">
-    <a class="logo" href="#top">Kennedy Roofing Specialists</a>
-    <nav aria-label="Main"><a href="#services">Services</a><a href="#hours">Hours</a><a href="#visit">Visit</a></nav>
-    <a class="btn btn-sm" href="tel:3307457728">Call for a quote</a>
+<div class="demo-bar">Practice design for Kennedy Roofing Specialists by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
+
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="where">Family-owned roofing in Barberton, Ohio</p>
+      <h1>Roofing in Barberton.</h1>
+      <p class="lede">Roof replacement, roof repair, commercial roofing and gutters. Call Kennedy Roofing to ask about a quote.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+13307457728"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (330) 745-7728</a>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Kennedy%20Roofing%20Specialists%2C%201832%20W%20Turkeyfoot%20Lake%20Rd%2C%20Barberton%2C%20OH%2044203" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+
+    <div class="roof-wrap">
+      <svg class="roof" viewBox="0 0 600 440" role="img" aria-label="Drawing of a house roof with shingle courses, a chimney, a gutter and downspout, and a chalked rise and run triangle.">
+        <defs>
+          <pattern id="tabs" width="44" height="56" patternUnits="userSpaceOnUse">
+            <rect width="44" height="56" fill="#3a4650"/>
+            <rect x="0" y="28" width="44" height="28" fill="#323d46"/>
+            <path d="M0 0H44M0 28H44M0 56H44" stroke="#151d23" stroke-width="3"/>
+            <path d="M0 0V28M22 28V56" stroke="#151d23" stroke-width="2.5"/>
+            <path d="M0 3.5H44M0 31.5H44" stroke="#4d5b66" stroke-width="1.5"/>
+          </pattern>
+          <pattern id="ticks-h" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0V9M7 0V5" stroke="#16242d" stroke-width="1.5"/></pattern>
+          <clipPath id="plane"><rect x="0" y="-140" width="520" height="140"/></clipPath>
+        </defs>
+
+        <!-- wall under the eave -->
+        <polygon points="60,370 554,209 554,432 60,432" fill="#2a3a46"/>
+        <rect x="380" y="320" width="98" height="70" fill="#0f171d"/>
+        <rect x="380" y="320" width="98" height="70" fill="none" stroke="#5e7585" stroke-width="5"/>
+        <path d="M429 320V390M380 355H478" stroke="#5e7585" stroke-width="4"/>
+
+        <!-- roof plane, laid course by course -->
+        <g transform="translate(60 370) rotate(-18)">
+          <g clip-path="url(#plane)">
+            <rect x="0" y="-140" width="520" height="140" fill="url(#tabs)"/>
+            <rect x="0" y="-140" width="520" height="140" fill="#18222a" class="lay"/>
+          </g>
+          <!-- ridge cap -->
+          <rect x="-6" y="-146" width="532" height="14" fill="#4f5e6a"/>
+          <rect x="-6" y="-146" width="532" height="14" fill="url(#ticks-h)" opacity=".55"/>
+          <!-- gutter -->
+          <rect x="-8" y="0" width="538" height="16" rx="3" fill="#c9d1d5"/>
+          <rect x="-8" y="3" width="538" height="3" fill="#eef2f4"/>
+          <rect x="-8" y="12" width="538" height="4" fill="#8d999f"/>
+        </g>
+
+        <!-- chimney with flashing -->
+        <g>
+          <rect x="318" y="58" width="52" height="188" fill="#6b3b2e"/>
+          <path d="M318 98H370M318 138H370M318 178H370M318 218H370" stroke="#4a281f" stroke-width="3"/>
+          <path d="M344 58V98M331 98V138M357 98V138M344 138V178M331 178V218M357 178V218" stroke="#4a281f" stroke-width="3"/>
+          <rect x="312" y="50" width="64" height="12" fill="#8d999f"/>
+          <polygon points="308,248 380,248 380,238 308,238" fill="#c9d1d5"/>
+        </g>
+
+        <!-- downspout -->
+        <rect x="540" y="214" width="16" height="218" fill="#c9d1d5"/>
+        <rect x="544" y="214" width="3" height="218" fill="#eef2f4"/>
+        <rect x="536" y="240" width="24" height="8" fill="#8d999f"/>
+        <rect x="536" y="330" width="24" height="8" fill="#8d999f"/>
+
+        <!-- chalked pitch triangle -->
+        <g fill="none" stroke="#6db3ff" stroke-width="3.5" stroke-dasharray="14 9" stroke-linecap="butt">
+          <path d="M60 424H300V292"/>
+        </g>
+        <path d="M60 424L300 292" stroke="#6db3ff" stroke-width="3.5" stroke-dasharray="14 9" fill="none"/>
+        <path d="M284 424V408H300" stroke="#6db3ff" stroke-width="3" fill="none"/>
+        <text x="136" y="414">RUN</text>
+        <text x="312" y="368">RISE</text>
+      </svg>
+      <p class="roof-cap">The shingles go on one course at a time. A roof is built from the eave up.</p>
+    </div>
   </div>
+  <div class="fringe" aria-hidden="true"><i></i><i></i></div>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-in">
-      <p class="eyebrow">Roofing · Barberton, Ohio</p>
-      <h1>A roof that lasts.<br>Call Kennedy Roofing.</h1>
-      <p class="lede">Family-owned roofing in Barberton: roof replacement, roof repair, commercial roofing and gutters. Call for a free quote.</p>
-      <div class="cta-row">
-        <a class="btn" href="tel:3307457728"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call for a quote</a>
-        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=1832%20W%20Turkeyfoot%20Lake%20Rd%2C%20Barberton%2C%20OH%2044203" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Directions</a>
-      </div>
-      <p class="status" id="open-status" aria-live="polite"></p>
+<main class="on-light">
+<section class="services" aria-labelledby="svc-h">
+  <div class="wrap svc-grid">
+    <div class="svc-side">
+      <h2 id="svc-h">Roofs, repairs and gutters.</h2>
+      <p class="svc-intro">For homes and for commercial buildings: roofing, roof repair and gutter installation.</p>
+      <p class="svc-note">Every roof is different. <a href="tel:+13307457728">Call (330) 745-7728</a> to ask about a quote.</p>
     </div>
-  </section>
+    <ul class="svc">
+      <li>
+        <svg viewBox="0 0 76 60" aria-hidden="true"><path d="M6 34L38 8L70 34" fill="none" stroke="#141c22" stroke-width="5" stroke-linejoin="miter"/><path d="M14 30V54H62V30" fill="none" stroke="#141c22" stroke-width="5"/><path d="M30 54V40H46V54" fill="#f2862b" stroke="#141c22" stroke-width="3"/></svg>
+        <div>
+          <h3>Residential roofing</h3>
+          <p>Roofing for homes, including replacement and repair.</p>
+        </div>
+      </li>
+      <li>
+        <svg viewBox="0 0 76 60" aria-hidden="true"><path d="M6 20H70V54H6Z" fill="none" stroke="#141c22" stroke-width="5"/><path d="M2 20H74" stroke="#141c22" stroke-width="5"/><path d="M2 14V20M74 14V20" stroke="#141c22" stroke-width="5"/><rect x="42" y="6" width="14" height="14" fill="#f2862b" stroke="#141c22" stroke-width="3"/></svg>
+        <div>
+          <h3>Commercial roofing</h3>
+          <p>Roofing for commercial and industrial buildings.</p>
+        </div>
+      </li>
+      <li>
+        <svg viewBox="0 0 76 60" aria-hidden="true"><path d="M4 50L20 20H72L56 50Z" fill="none" stroke="#141c22" stroke-width="5" stroke-linejoin="miter"/><path d="M26 36H50" stroke="#141c22" stroke-width="3"/><circle cx="38" cy="36" r="7" fill="#f2862b" stroke="#141c22" stroke-width="3"/></svg>
+        <div>
+          <h3>Roof repair</h3>
+          <p>Roof leak repair.</p>
+        </div>
+      </li>
+      <li>
+        <svg viewBox="0 0 76 60" aria-hidden="true"><path d="M4 12H62Q70 12 70 20V24H4Z" fill="none" stroke="#141c22" stroke-width="5" stroke-linejoin="round"/><path d="M62 28V54" stroke="#141c22" stroke-width="7"/><path d="M62 34V54" stroke="#f2862b" stroke-width="2.5"/></svg>
+        <div>
+          <h3>Gutter installation</h3>
+          <p>Gutter installation.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
 
-  <section id="services" class="section">
-    <div class="wrap">
-      <h2>Services</h2>
-      <ul class="svc-list">
-        <li class="svc">
-          <div class="svc-top"><h3>Residential roofing</h3></div>
-          <p>Roof replacement and new roofs for homes.</p>
-        </li>
-        <li class="svc">
-          <div class="svc-top"><h3>Commercial roofing</h3></div>
-          <p>Commercial and industrial roof inspections, repairs and replacement.</p>
-        </li>
-        <li class="svc">
-          <div class="svc-top"><h3>Roof repair</h3></div>
-          <p>Leaks and storm damage repaired, with 24/7 emergency roof repair.</p>
-        </li>
-        <li class="svc">
-          <div class="svc-top"><h3>Gutter installation</h3></div>
-          <p>Gutters and downspouts that carry water away from your home.</p>
-        </li></ul>
-      <p class="note">Every roof is different. Call (330) 745-7728 for a free quote.</p>
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <svg class="sq" viewBox="0 0 300 300" role="img" aria-label="Drawing of a steel framing square, the L-shaped tool roofers use to mark rafter cuts.">
+      <defs>
+        <pattern id="tv" width="12" height="10" patternUnits="userSpaceOnUse"><path d="M12 0H4M12 5H8" stroke="#16242d" stroke-width="1.6"/></pattern>
+        <pattern id="th" width="10" height="12" patternUnits="userSpaceOnUse"><path d="M0 0V8M5 0V4" stroke="#16242d" stroke-width="1.6"/></pattern>
+        <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7dde0"/><stop offset=".5" stop-color="#b3bdc2"/><stop offset="1" stop-color="#c9d1d5"/></linearGradient>
+      </defs>
+      <polygon points="24,20 72,20 72,228 284,228 284,276 24,276" fill="url(#steel)" stroke="#16242d" stroke-width="3"/>
+      <rect x="60" y="22" width="12" height="206" fill="url(#tv)"/>
+      <rect x="72" y="228" width="210" height="12" fill="url(#th)"/>
+      <circle cx="48" cy="44" r="6" fill="#18222a"/>
+      <circle cx="260" cy="252" r="6" fill="#18222a"/>
+      <text x="48" y="140" font-family="Staatliches, Impact, sans-serif" font-size="30" letter-spacing="2" fill="#16242d" transform="rotate(-90 48 140)" text-anchor="middle">KENNEDY</text>
+      <text x="150" y="264" font-family="Staatliches, Impact, sans-serif" font-size="22" letter-spacing="1.5" fill="#16242d" text-anchor="middle">ROOFING SPECIALISTS</text>
+    </svg>
+    <div>
+      <h2 id="about-h">Family-owned roofing in Northeast Ohio.</h2>
+      <p>Kennedy Roofing Specialists is a family-owned and operated roofing company based on W Turkeyfoot Lake Rd in Barberton. Its site says the founder is certified by CertainTeed.</p>
+      <ul class="facts">
+        <li>Family-owned and operated</li>
+        <li>Founder CertainTeed certified (per its site)</li>
+        <li>BBB accredited</li>
+      </ul>
     </div>
-  </section>
-
-  <section class="section alt">
-    <div class="wrap one-col">
-      <div>
-        <h2>Family-owned roofing in Northeast Ohio.</h2>
-        <p>Kennedy Roofing Specialists is a family-owned and operated roofing company based on W Turkeyfoot Lake Rd in Barberton. The company is certified by CertainTeed. The focus is roof replacement and roof repair, for homes and commercial buildings. Call (330) 745-7728 or email krsroof@gmail.com for a free quote.</p>
-        <ul class="chips"><li>Free quotes</li><li>Family-owned and operated</li><li>CertainTeed certified</li><li>BBB accredited</li></ul>
-      </div>
-      
-    </div>
-  </section>
-  
-
-  <section id="hours" class="section">
-    <div class="wrap two-col">
-      <div>
-        <h2>Hours</h2>
-        <p class="note">Call <a href="tel:3307457728">(330) 745-7728</a> for today's hours.</p>
-      </div>
-      <div id="visit">
-        <h2>Visit</h2>
-        <address>
-          <a href="https://www.google.com/maps/dir/?api=1&destination=1832%20W%20Turkeyfoot%20Lake%20Rd%2C%20Barberton%2C%20OH%2044203" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>1832 W Turkeyfoot Lake Rd, Barberton, OH 44203</a>
-          <a href="tel:3307457728"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(330) 745-7728</a>
-          <a href="mailto:krsroof@gmail.com">krsroof@gmail.com</a>
-        </address>
-      </div>
-    </div>
-  </section>
-
-  <section class="section book-band">
-    <div class="wrap band-in">
-      <h2>Leak or worn-out roof? Call Kennedy Roofing for a free quote.</h2>
-      <a class="btn" href="tel:3307457728"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call for a quote</a>
-    </div>
-  </section>
+  </div>
+</section>
 </main>
 
-<footer class="foot">
-  <div class="wrap foot-in">
-    <p>© <span id="yr"></span> Kennedy Roofing Specialists</p>
-    <p class="socials"></p>
+<section class="visit" aria-labelledby="visit-h">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 id="visit-h">1832 W Turkeyfoot Lake Rd</h2>
+      <p class="city">Barberton, Ohio 44203</p>
+      <div class="acts">
+        <a class="btn" href="tel:+13307457728"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (330) 745-7728</a>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Kennedy%20Roofing%20Specialists%2C%201832%20W%20Turkeyfoot%20Lake%20Rd%2C%20Barberton%2C%20OH%2044203" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <p class="mail">Prefer email? <a href="mailto:krsroof@gmail.com">krsroof@gmail.com</a></p>
+    </div>
+    <div class="quote">
+      <h3>Ask about a quote</h3>
+      <p>Tell them about the roof, the leak or the gutters. Call to get started.</p>
+      <a class="tel" href="tel:+13307457728">(330) 745-7728</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Practice design for Kennedy Roofing Specialists by Soliman A., University of Akron, not the official website. The roof and the framing square are illustrations.</p>
   </div>
 </footer>
 
-<nav class="mobile-bar" aria-label="Quick actions">
-  <a href="tel:3307457728"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call</span></a>
-  <a href="https://www.google.com/maps/dir/?api=1&destination=1832%20W%20Turkeyfoot%20Lake%20Rd%2C%20Barberton%2C%20OH%2044203" target="_blank" rel="noopener" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Directions</span></a>
-  <a href="#hours"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zm-2 8h14v10H5z"/></svg><span>Hours</span></a>
-</nav>
-
-<script>
-(function(){
-  document.getElementById('yr').textContent=new Date().getFullYear();
-  // "Open now" uses the shop's own time zone, not the visitor's clock.
-  var parts={};
-  new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'long',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
-    .formatToParts(new Date()).forEach(function(p){parts[p.type]=p.value});
-  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-  var day=days.indexOf(parts.weekday),mins=(+parts.hour)*60+(+parts.minute);
-  var toMin=function(s){var p=s.split(':');return +p[0]*60+ +p[1]};
-  var rows=document.querySelectorAll('.hours tr'),el=document.getElementById('open-status'),msg='';
-  rows.forEach(function(r){
-    if(+r.dataset.day!==day)return;
-    r.classList.add('today');
-    // data-slots: "09:00-13:30-1:30pm,16:00-19:30-7:30pm" (split shifts allowed)
-    msg='<span class="dot"></span>Closed now';
-    (r.dataset.slots||'').split(',').forEach(function(s){
-      var p=s.split('-');
-      if(p[0]&&mins>=toMin(p[0])&&mins<toMin(p[1]))msg='<span class="dot open"></span>Open now · until '+p[2];
-    });
-  });
-  el.innerHTML=msg;
-})();
-</script>
+<div class="callbar"><span>Kennedy Roofing</span><a href="tel:+13307457728">Call now</a></div>
 </body>
 </html>

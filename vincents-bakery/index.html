@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Vincent's Bakery | Cuyahoga Falls, Ohio (free preview)</title>
-<meta name="description" content="Preview page for Vincent's Bakery, 2038 Bailey Rd, Cuyahoga Falls, Ohio. Italian-style pastries, cassata and wedding cakes, cannoli, cream sticks, donuts and bread. Call (330) 923-8217.">
+<title>Vincent's Bakery | Cuyahoga Falls, Ohio (practice design)</title>
+<meta name="description" content="Preview page for Vincent's Bakery, 2038 Bailey Rd, Cuyahoga Falls, Ohio. Italian Style Pastries, per its Facebook page. Italian wedding cake, cannoli, cream sticks, donuts and tea cookies. Call (330) 923-8217.">
 <meta name="theme-color" content="#d3b88c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,7 +65,7 @@ h1{font-size:clamp(2.8rem,6.4vw,5.2rem);letter-spacing:-.005em}
 .case{background:var(--box);padding:clamp(3rem,7vw,6rem) 0 clamp(3rem,7vw,5.5rem)}
 .case h2,.about h2{font-size:clamp(2rem,4vw,3.2rem)}
 .case-intro{margin-top:.9rem;max-width:34em}
-.tags{list-style:none;margin:3.25rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.75rem clamp(1.25rem,3vw,2.25rem)}
+.tags{list-style:none;margin:3.25rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.75rem clamp(1.25rem,3vw,2.25rem)}
 .tags>li{position:relative;filter:drop-shadow(0 5px 5px rgba(70,45,15,.28));display:flex}
 .tag{flex:1;background:var(--manila);padding:2.6rem 1.5rem 1.5rem;clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%);position:relative}
 .tag::before{z-index:1;content:"";position:absolute;top:13px;left:50%;width:15px;height:15px;margin-left:-7px;border-radius:50%;background:var(--box);box-shadow:inset 0 1px 2px rgba(0,0,0,.35)}
@@ -76,7 +76,8 @@ h1{font-size:clamp(2.8rem,6.4vw,5.2rem);letter-spacing:-.005em}
 .tag li small{display:block;font-size:.95rem;color:#4b3a2d;margin-top:.1rem}
 .tag.call{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.1rem;background:var(--kraft)}
 .tag.call p{font-size:1.2rem;max-width:15em}
-.tag.call .btn{font-size:1.05rem;padding:.55rem 1.1rem}
+.nw{white-space:nowrap}
+.tag.call .btn{white-space:nowrap;font-size:1.05rem;padding:.55rem 1.1rem}
 
 /* ---------- about ---------- */
 .about{padding:clamp(3rem,7vw,6rem) 0}
@@ -107,7 +108,7 @@ footer p{max-width:48em}
 
 .callbar{display:none}
 
-@media (max-width:900px){
+@media (max-width:1100px){
   .tags{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:860px){
@@ -132,7 +133,7 @@ footer p{max-width:48em}
 </style>
 </head>
 <body>
-<div class="demo-bar">Free preview made for Vincent's Bakery by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
+<div class="demo-bar">Practice design for Vincent's Bakery by <a href="https://iiciel.github.io/Portfolio" target="_blank" rel="noopener">Soliman A.</a> · not the official website</div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
@@ -146,9 +147,9 @@ footer p{max-width:48em}
     <div>
       <p class="where">Bailey Rd, Cuyahoga Falls, Ohio</p>
       <h1>Vincent's Bakery</h1>
-      <p class="lede">An old-school Italian-style bakery: cassata and wedding cakes, cannoli, cream sticks, donuts and cookies.</p>
+      <p class="lede">Italian Style Pastries, as its Facebook page puts it. A 2018 Falls Free Press article found Italian wedding cake, cannoli, cream sticks, donuts and tea cookies.</p>
       <div class="cta-row">
-        <a class="btn" href="tel:+13309238217"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call to order a cake</a>
+        <a class="btn" href="tel:+13309238217"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call to order</a>
         <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Vincent%27s%20Bakery%2C%202038%20Bailey%20Rd%2C%20Cuyahoga%20Falls%2C%20OH%2044221" target="_blank" rel="noopener">Get directions</a>
       </div>
     </div>
@@ -206,14 +207,12 @@ footer p{max-width:48em}
 <section class="case" aria-labelledby="case-h">
   <div class="wrap">
     <h2 id="case-h">What's in the case.</h2>
-    <p class="case-intro">Names only, because the case changes from day to day.</p>
+    <p class="case-intro">Names only, from a 2018 Falls Free Press article and a Sept 23 Facebook post. Call to hear what is in the case today.</p>
     <ul class="tags">
-      <li><span class="loop" aria-hidden="true"></span><div class="tag"><h3>Cakes</h3><ul><li>Italian wedding cake<small>The bakery's best-known cake.</small></li><li>Strawberry cassata cake</li><li>Italian cassata cake</li><li>Birthday cakes</li><li>Half-sheet white cake</li><li>Special requests<small>Call ahead to talk through a cake for your occasion.</small></li></ul></div></li>
-      <li><span class="loop" aria-hidden="true"></span><div class="tag"><h3>Donuts and pastries</h3><ul><li>Cream sticks</li><li>Donuts and Boston cream</li><li>Apple fritters</li><li>French eclairs</li><li>Elephant ears<small>Filled and unfilled.</small></li><li>Almond and apple strudel</li><li>Hollywood squares</li></ul></div></li>
-      <li><span class="loop" aria-hidden="true"></span><div class="tag call"><p>Call for today's selection, or to order a cake.</p><a class="btn" href="tel:+13309238217">Call (330) 923-8217</a></div></li>
+      <li><span class="loop" aria-hidden="true"></span><div class="tag"><h3>Cakes and cookies</h3><ul><li>Italian wedding cake</li><li>Pumpkin rolls, whole or half<small>Seasonal, per a Sept 23 Facebook post.</small></li><li>Tea cookies</li></ul></div></li>
+      <li><span class="loop" aria-hidden="true"></span><div class="tag"><h3>Donuts and pastries</h3><ul><li>Cream sticks</li><li>Donuts and Boston cream</li><li>French eclairs</li><li>Elephant ears</li><li>Strudel</li><li>Hollywood squares</li></ul></div></li>
       <li><span class="loop" aria-hidden="true"></span><div class="tag"><h3>Italian pastries</h3><ul><li>Cannoli</li><li>Sfogliatelle (lobster tails)</li><li>Biscotti</li><li>Pizzelles</li></ul></div></li>
-      <li><span class="loop" aria-hidden="true"></span><div class="tag"><h3>Pies and cookies</h3><ul><li>Apple double-crust pie</li><li>Apple crumb pie</li><li>Chocolate cream</li><li>Tea cookies</li><li>Iced sugar cookies</li></ul></div></li>
-      <li><span class="loop" aria-hidden="true"></span><div class="tag"><h3>Bread</h3><ul><li>Italian bread</li><li>Homestyle bread</li><li>Cracked wheat</li><li>Rolls, buns, pumpernickel and rye<small>Made to order. Call ahead.</small></li></ul></div></li>
+      <li><span class="loop" aria-hidden="true"></span><div class="tag call"><p>For today's selection or to order a cake:<strong class="nw" style="display:block;margin-top:.35rem;font-size:1.3rem">(330) 923-8217</strong></p><a class="btn" href="tel:+13309238217">Call the bakery</a></div></li>
     </ul>
   </div>
 </section>
@@ -223,7 +222,7 @@ footer p{max-width:48em}
   <div class="wrap about-grid">
     <div>
       <h2 id="about-h">Grab a box to go.</h2>
-      <p>Vincent's is a small, family-owned shop in a Bailey Rd strip plaza, baking for more than 60 years. There is plenty of parking but no seating, so the pastries go home in a box.</p>
+      <p>Vincent's is on Bailey Rd in Cuyahoga Falls, and the BBB lists it as started in 1960. A 2018 Falls Free Press article described a counter with no tables or booths, so the pastries go home in a box.</p>
     </div>
     <div class="stamps">
       <a class="stamp" href="https://www.facebook.com/people/Vincents-Bakery/100063492825290/" target="_blank" rel="noopener"><b>Italian Style Pastries</b><span>Find the bakery on Facebook</span></a>
@@ -245,17 +244,16 @@ footer p{max-width:48em}
     <div class="ticket">
       <h3>Hours</h3>
       <dl>
-        <dt>Wednesday to Saturday</dt><dd>8 AM to 4 PM</dd>
-        <dt>Sunday to Tuesday</dt><dd>Closed</dd>
+        <dt>Open</dt><dd>Call for hours</dd>
       </dl>
-      <p class="fine">Hours as listed online. Call to confirm before you drive over.</p>
+      <p class="fine">Call before you drive over.</p>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <p>Preview by Soliman A., University of Akron. Not affiliated with Vincent's Bakery. Built from public listings; the box is an illustration.</p>
+    <p>Practice design for Vincent's Bakery by Soliman A., University of Akron, not the official website. Built from its Facebook page, the BBB and a 2018 Falls Free Press article; the box is an illustration.</p>
   </div>
 </footer>
 
